@@ -45,3 +45,6 @@ files at build time; nothing is fetched while running.
 ## License
 
 Apache-2.0.
+
+"Dooservice" and its logo are trademarks and are not covered by the license: see
+[TRADEMARK.md](TRADEMARK.md). Contributions require the [Contributor License Agreement](CLA.md).
