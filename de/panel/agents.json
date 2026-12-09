@@ -404,9 +404,7 @@
       "certificate_one": "{{count}} Zertifikat",
       "certificate_other": "{{count}} Zertifikate",
       "record_one": "{{count}} Eintrag",
-      "record_other": "{{count}} Einträge",
-      "hostname_one": "{{count}} Relay-Name",
-      "hostname_other": "{{count}} Relay-Namen"
+      "record_other": "{{count}} Einträge"
     }
   }
 }

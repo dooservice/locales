@@ -421,10 +421,7 @@
       "certificate_many": "{{count}} certificati",
       "record_one": "{{count}} record",
       "record_other": "{{count}} record",
-      "record_many": "{{count}} record",
-      "hostname_one": "{{count}} nome del relay",
-      "hostname_other": "{{count}} nomi del relay",
-      "hostname_many": "{{count}} nomi del relay"
+      "record_many": "{{count}} record"
     }
   }
 }
