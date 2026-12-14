@@ -8,7 +8,6 @@
     "environment": "ENVIRONNEMENT",
     "backup": "SAUVEGARDE",
     "update": "MISE À JOUR",
-    "billing": "FACTURATION",
     "account": "COMPTE",
     "test": "TEST"
   },
@@ -164,45 +163,6 @@
       "cpu": "CPU"
     },
     "leave": "Ne plus recevoir ces alertes"
-  },
-  "billing": {
-    "go": "Aller à la facturation",
-    "nothing_deleted": "Rien de ce que vous avez n'est supprimé en raison d'un paiement en attente.",
-    "card_refused": {
-      "subject": "Nous n'avons pas pu prélever votre abonnement",
-      "detail": "Votre banque a répondu : {reason}.",
-      "retry": "Nous réessaierons le {date}.",
-      "change": "Vous pouvez changer de carte depuis la facturation."
-    },
-    "plan_ended": {
-      "subject": "Votre offre a pris fin faute de paiement",
-      "detail": "Vos projets continuent de tourner sur vos serveurs. La plateforme continue de fonctionner sur celui que vous conservez dans l'offre gratuite ; pour les autres, vous pouvez les consulter, télécharger leurs sauvegardes ou les supprimer. Abonnez-vous à nouveau depuis la facturation quand vous le souhaitez."
-    },
-    "plan_cancelled": {
-      "subject": "Votre offre a pris fin comme vous l'avez demandé",
-      "detail": "La période que vous avez payée est terminée et l'abonnement n'a pas été renouvelé. Vos projets continuent de tourner sur vos serveurs. La plateforme continue de fonctionner sur celui que vous conservez dans l'offre gratuite ; pour les autres, vous pouvez les consulter, télécharger leurs sauvegardes ou les supprimer. Abonnez-vous à nouveau depuis la facturation quand vous le souhaitez."
-    },
-    "copies_ending": {
-      "subject": "Vos sauvegardes hors site seront bientôt supprimées",
-      "detail": "Votre offre a pris fin et les sauvegardes conservées hors de vos serveurs seront supprimées le {date}. Téléchargez-les avant si vous en avez besoin, ou réactivez l'offre pour les conserver."
-    },
-    "copies_deleted": {
-      "subject": "Vos sauvegardes hors site ont été supprimées",
-      "detail": "Quatre-vingt-dix jours se sont écoulés depuis la fin de votre offre. Les sauvegardes sur vos propres serveurs ne sont pas touchées."
-    },
-    "declines": {
-      "insufficient_funds": "la carte n'a pas une provision suffisante",
-      "stolen_card": "la carte a été déclarée volée",
-      "lost_card": "la carte a été déclarée perdue",
-      "invalid_cvv": "le code de sécurité est incorrect",
-      "expired_card": "la carte a expiré",
-      "invalid_card": "la carte n'est pas valide",
-      "invalid_transaction": "la transaction n'est pas valide",
-      "issuer_not_available": "la banque n'est pas disponible pour le moment",
-      "contact_issuer": "la banque vous demande de la contacter",
-      "authentication_required": "la banque a demandé à confirmer le paiement",
-      "generic": "le paiement a été refusé"
-    }
   },
   "audience": {
     "invitation": {

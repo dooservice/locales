@@ -8,7 +8,6 @@
     "environment": "UMGEBUNG",
     "backup": "BACKUP",
     "update": "UPDATE",
-    "billing": "ABRECHNUNG",
     "account": "KONTO",
     "test": "TEST"
   },
@@ -164,45 +163,6 @@
       "cpu": "CPU"
     },
     "leave": "Diese Alarme nicht mehr erhalten"
-  },
-  "billing": {
-    "go": "Zur Abrechnung",
-    "nothing_deleted": "Wegen einer ausstehenden Zahlung wird nichts von dir gelöscht.",
-    "card_refused": {
-      "subject": "Wir konnten dein Abonnement nicht abbuchen",
-      "detail": "Deine Bank hat geantwortet: {reason}.",
-      "retry": "Wir versuchen es am {date} erneut.",
-      "change": "Du kannst die Karte unter Abrechnung ändern."
-    },
-    "plan_ended": {
-      "subject": "Dein Plan ist wegen fehlender Zahlung beendet",
-      "detail": "Deine Projekte laufen auf deinen Servern weiter. Die Plattform funktioniert weiter für das Projekt, das du im kostenlosen Plan behältst; die übrigen kannst du ansehen, ihre Backups herunterladen oder löschen. Du kannst jederzeit unter Abrechnung wieder abonnieren."
-    },
-    "plan_cancelled": {
-      "subject": "Dein Plan ist wie gewünscht beendet",
-      "detail": "Der bezahlte Zeitraum ist abgelaufen und das Abonnement wurde nicht verlängert. Deine Projekte laufen auf deinen Servern weiter. Die Plattform funktioniert weiter für das Projekt, das du im kostenlosen Plan behältst; die übrigen kannst du ansehen, ihre Backups herunterladen oder löschen. Du kannst jederzeit unter Abrechnung wieder abonnieren."
-    },
-    "copies_ending": {
-      "subject": "Deine externen Backups werden bald gelöscht",
-      "detail": "Dein Plan ist beendet, und die außerhalb deiner Server aufbewahrten Backups werden am {date} gelöscht. Lade sie vorher herunter, wenn du sie brauchst, oder aktiviere den Plan wieder, um sie zu behalten."
-    },
-    "copies_deleted": {
-      "subject": "Deine externen Backups wurden gelöscht",
-      "detail": "Seit dem Ende deines Plans sind neunzig Tage vergangen. Die Backups auf deinen eigenen Servern bleiben unberührt."
-    },
-    "declines": {
-      "insufficient_funds": "die Karte ist nicht ausreichend gedeckt",
-      "stolen_card": "die Karte wurde als gestohlen gemeldet",
-      "lost_card": "die Karte wurde als verloren gemeldet",
-      "invalid_cvv": "der Sicherheitscode ist falsch",
-      "expired_card": "die Karte ist abgelaufen",
-      "invalid_card": "die Karte ist ungültig",
-      "invalid_transaction": "die Transaktion ist ungültig",
-      "issuer_not_available": "die Bank ist gerade nicht erreichbar",
-      "contact_issuer": "die Bank bittet dich, sie zu kontaktieren",
-      "authentication_required": "die Bank möchte die Zahlung bestätigen lassen",
-      "generic": "die Zahlung wurde abgelehnt"
-    }
   },
   "audience": {
     "invitation": {

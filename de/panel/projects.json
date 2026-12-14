@@ -21,10 +21,6 @@
     "deleteConfirm": "Projekt löschen",
     "resources": "Ressourcen",
     "addons": "Addons",
-    "hold": {
-      "restricted": "Eingeschränkt",
-      "copies_deleted": "Eingeschränkt"
-    },
     "state": {
       "running": "Online",
       "starting": "Startet",

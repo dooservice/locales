@@ -72,7 +72,7 @@
     "saved": "Enregistré.",
     "saveFailed": "Impossible d'enregistrer le nom.",
     "delete": "Supprimer l'organisation",
-    "deleteHint": "Définitif. Déplacez ou supprimez d'abord ses projets et ses serveurs : la suppression est refusée tant qu'il en reste. Une offre payante prend fin à ce moment et n'est pas renouvelée ; un prélèvement des 14 derniers jours peut être remboursé selon la politique de remboursement.",
+    "deleteHint": "Définitif. Déplacez ou supprimez d'abord ses projets et ses serveurs : la suppression est refusée tant qu'il en reste.",
     "deleteConfirm": "Saisissez {{name}} pour confirmer",
     "deleteFailed": "Impossible de la supprimer. Elle contient probablement encore des projets ou des serveurs."
   },
@@ -102,7 +102,7 @@
     "subtitle": "Où une copie de chaque sauvegarde est conservée hors de vos serveurs, et ce qu'occupe chaque projet.",
     "locations": "Emplacements",
     "locationsHint": "Chaque copie est conservée dans chaque emplacement actif.",
-    "noLocations": "Votre offre conserve les sauvegardes uniquement sur vos serveurs. Les emplacements externes sont inclus dans les offres payantes.",
+    "noLocations": "Les sauvegardes sont conservées uniquement sur vos serveurs.",
     "location": "Emplacement {{position}}",
     "state": {
       "active": "Actif",
@@ -110,10 +110,9 @@
       "notBuilt": "Bientôt disponible"
     },
     "why": {
-      "notBought": "Une copie supplémentaire de chaque sauvegarde dans une autre région. S'ajoute depuis Facturation.",
+      "notBought": "Une copie supplémentaire de chaque sauvegarde dans une autre région.",
       "notBuilt": "Bientôt disponible."
     },
-    "buy": "Ajouter dans Facturation",
     "left": "{{left}} libres",
     "empty": "Aucune sauvegarde ici pour l'instant.",
     "configured": "Configuré",
@@ -178,18 +177,12 @@
     "formerUser": "Un compte supprimé",
     "formerMember": "Un ancien membre",
     "backup": "sauvegarde {{id}}",
-    "freePlan": "Offre gratuite",
-    "periods": {
-      "monthly": "mensuel",
-      "yearly": "annuel"
-    },
     "modes": {
       "production": "production",
       "development": "développement"
     },
     "subjects": {
-      "organization": "L’organisation",
-      "subscription": "Abonnement"
+      "organization": "L’organisation"
     },
     "actors": {
       "agent": "Serveur {{id}}",
@@ -242,15 +235,6 @@
       "console": {
         "production_opened": "Console de production ouverte",
         "policy_changed": "Règle de la console de production modifiée"
-      },
-      "billing": {
-        "subscribed": "Abonnement souscrit",
-        "plan_changed": "Offre modifiée",
-        "add_ons_changed": "Options modifiées",
-        "canceled": "Abonnement résilié",
-        "resumed": "Abonnement repris",
-        "card_replaced": "Carte remplacée",
-        "profile_saved": "Coordonnées de facturation mises à jour"
       },
       "server": {
         "enrolled": "Serveur enregistré",

@@ -133,8 +133,7 @@
         "title": "Stockage",
         "body": "Ce que contient le disque de cette machine, projet par projet.",
         "points": [
-          "Base de données, fichiers et sauvegardes conservées ici",
-          "Les sauvegardes déjà hors du serveur apparaissent dans Facturation"
+          "Base de données, fichiers et sauvegardes conservées ici"
         ]
       },
       "updates": {

@@ -133,8 +133,7 @@
         "title": "Speicher",
         "body": "Was die Festplatte dieser Maschine enthält, Projekt für Projekt.",
         "points": [
-          "Datenbank, Dateien und die hier aufbewahrten Backups",
-          "Backups, die bereits außerhalb des Servers liegen, stehen unter Abrechnung"
+          "Datenbank, Dateien und die hier aufbewahrten Backups"
         ]
       },
       "updates": {

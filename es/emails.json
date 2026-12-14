@@ -8,7 +8,6 @@
     "environment": "ENTORNO",
     "backup": "COPIAS",
     "update": "ACTUALIZACIÓN",
-    "billing": "FACTURACIÓN",
     "account": "CUENTA",
     "test": "PRUEBA"
   },
@@ -164,45 +163,6 @@
       "cpu": "CPU"
     },
     "leave": "Dejar de recibir estas alertas"
-  },
-  "billing": {
-    "go": "Ir a facturación",
-    "nothing_deleted": "Nada de lo que tienes se borra por un pago pendiente.",
-    "card_refused": {
-      "subject": "No pudimos cobrar tu suscripción",
-      "detail": "El banco respondió: {reason}.",
-      "retry": "Lo volveremos a intentar el {date}.",
-      "change": "Puedes cambiar la tarjeta desde facturación."
-    },
-    "plan_ended": {
-      "subject": "Tu plan terminó por falta de pago",
-      "detail": "Tus proyectos siguen funcionando en tus servidores. La plataforma sigue trabajando con el que conservas en el plan gratuito; los demás se pueden ver, descargar sus copias o eliminar. Vuelve a suscribirte desde facturación cuando quieras."
-    },
-    "plan_cancelled": {
-      "subject": "Tu plan terminó como pediste",
-      "detail": "El periodo que pagaste ha terminado y la suscripción no se renovó. Tus proyectos siguen funcionando en tus servidores. La plataforma sigue trabajando con el que conservas en el plan gratuito; los demás se pueden ver, descargar sus copias o eliminar. Vuelve a suscribirte desde facturación cuando quieras."
-    },
-    "copies_ending": {
-      "subject": "Tus copias de seguridad remotas se borrarán pronto",
-      "detail": "Tu plan terminó y las copias guardadas fuera de tus servidores se eliminarán el {date}. Descárgalas antes si las necesitas, o reactiva el plan para conservarlas."
-    },
-    "copies_deleted": {
-      "subject": "Tus copias de seguridad remotas se eliminaron",
-      "detail": "Pasaron 90 días desde que terminó tu plan. Las copias en tus propios servidores siguen intactas."
-    },
-    "declines": {
-      "insufficient_funds": "la tarjeta no tiene fondos suficientes",
-      "stolen_card": "la tarjeta figura como robada",
-      "lost_card": "la tarjeta figura como perdida",
-      "invalid_cvv": "el código de seguridad es incorrecto",
-      "expired_card": "la tarjeta está vencida",
-      "invalid_card": "la tarjeta no es válida",
-      "invalid_transaction": "la operación no es válida",
-      "issuer_not_available": "el banco no está disponible ahora",
-      "contact_issuer": "el banco pide que te comuniques con él",
-      "authentication_required": "el banco pidió confirmar el cobro",
-      "generic": "el pago fue rechazado"
-    }
   },
   "audience": {
     "invitation": {

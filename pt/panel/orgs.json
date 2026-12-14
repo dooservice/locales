@@ -72,7 +72,7 @@
     "saved": "Salvo.",
     "saveFailed": "Não foi possível salvar o nome.",
     "delete": "Excluir organização",
-    "deleteHint": "Permanente. Mova ou exclua os projetos e servidores dela antes — a exclusão é recusada enquanto restar algum. Um plano pago termina nesse momento e não é renovado; uma cobrança dos últimos 14 dias pode ser reembolsada conforme a política de reembolso.",
+    "deleteHint": "Permanente. Mova ou exclua os projetos e servidores dela antes — a exclusão é recusada enquanto restar algum.",
     "deleteConfirm": "Digite {{name}} para confirmar",
     "deleteFailed": "Não foi possível excluir. Provavelmente ela ainda tem projetos ou servidores."
   },
@@ -102,7 +102,7 @@
     "subtitle": "Onde uma cópia de cada backup fica guardada fora dos seus servidores, e quanto cada projeto ocupa.",
     "locations": "Locais",
     "locationsHint": "Cada cópia fica guardada em todos os locais ativos.",
-    "noLocations": "Seu plano guarda backups apenas nos seus servidores. Locais fora deles vêm com um plano pago.",
+    "noLocations": "Os backups ficam apenas nos seus servidores.",
     "location": "Local {{position}}",
     "state": {
       "active": "Ativo",
@@ -110,10 +110,9 @@
       "notBuilt": "Em breve"
     },
     "why": {
-      "notBought": "Uma cópia adicional de cada backup em outra região. Adicionada em Faturamento.",
+      "notBought": "Uma cópia adicional de cada backup em outra região.",
       "notBuilt": "Em breve."
     },
-    "buy": "Adicionar em Faturamento",
     "left": "{{left}} livres",
     "empty": "Ainda não há backups aqui.",
     "configured": "Configurado",
@@ -178,18 +177,12 @@
     "formerUser": "Uma conta eliminada",
     "formerMember": "Um antigo membro",
     "backup": "cópia {{id}}",
-    "freePlan": "Plano gratuito",
-    "periods": {
-      "monthly": "mensal",
-      "yearly": "anual"
-    },
     "modes": {
       "production": "produção",
       "development": "desenvolvimento"
     },
     "subjects": {
-      "organization": "A organização",
-      "subscription": "Subscrição"
+      "organization": "A organização"
     },
     "actors": {
       "agent": "Servidor {{id}}",
@@ -242,15 +235,6 @@
       "console": {
         "production_opened": "Consola de produção aberta",
         "policy_changed": "Política da consola de produção alterada"
-      },
-      "billing": {
-        "subscribed": "Subscrição contratada",
-        "plan_changed": "Plano alterado",
-        "add_ons_changed": "Extras alterados",
-        "canceled": "Subscrição cancelada",
-        "resumed": "Subscrição retomada",
-        "card_replaced": "Cartão substituído",
-        "profile_saved": "Dados de faturação atualizados"
       },
       "server": {
         "enrolled": "Servidor registado",

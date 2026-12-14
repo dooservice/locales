@@ -8,7 +8,6 @@
     "environment": "ENVIRONMENT",
     "backup": "BACKUP",
     "update": "UPDATE",
-    "billing": "BILLING",
     "account": "ACCOUNT",
     "test": "TEST"
   },
@@ -164,45 +163,6 @@
       "cpu": "CPU"
     },
     "leave": "Stop receiving these alerts"
-  },
-  "billing": {
-    "go": "Go to billing",
-    "nothing_deleted": "Nothing you have is deleted over a pending payment.",
-    "card_refused": {
-      "subject": "We could not charge your subscription",
-      "detail": "Your bank answered: {reason}.",
-      "retry": "We will try again on {date}.",
-      "change": "You can change the card from billing."
-    },
-    "plan_ended": {
-      "subject": "Your plan ended for lack of payment",
-      "detail": "Your projects keep running on your servers. The platform keeps working on the one you keep on the free plan; the rest can be viewed, their backups downloaded or deleted. Subscribe again from billing whenever you want."
-    },
-    "plan_cancelled": {
-      "subject": "Your plan ended as you asked",
-      "detail": "The period you paid for is over and the subscription was not renewed. Your projects keep running on your servers. The platform keeps working on the one you keep on the free plan; the rest can be viewed, their backups downloaded or deleted. Subscribe again from billing whenever you want."
-    },
-    "copies_ending": {
-      "subject": "Your off-site backups will be deleted soon",
-      "detail": "Your plan ended and the backups kept off your servers will be deleted on {date}. Download them before if you need them, or reactivate the plan to keep them."
-    },
-    "copies_deleted": {
-      "subject": "Your off-site backups were deleted",
-      "detail": "Ninety days passed since your plan ended. The backups on your own servers are untouched."
-    },
-    "declines": {
-      "insufficient_funds": "the card has insufficient funds",
-      "stolen_card": "the card was reported stolen",
-      "lost_card": "the card was reported lost",
-      "invalid_cvv": "the security code is wrong",
-      "expired_card": "the card has expired",
-      "invalid_card": "the card is not valid",
-      "invalid_transaction": "the transaction is not valid",
-      "issuer_not_available": "the bank is not available right now",
-      "contact_issuer": "the bank asks you to contact it",
-      "authentication_required": "the bank asked to confirm the charge",
-      "generic": "the payment was declined"
-    }
   },
   "audience": {
     "invitation": {

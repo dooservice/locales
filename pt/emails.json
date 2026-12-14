@@ -8,7 +8,6 @@
     "environment": "AMBIENTE",
     "backup": "BACKUP",
     "update": "ATUALIZAÇÃO",
-    "billing": "FATURAMENTO",
     "account": "CONTA",
     "test": "TESTE"
   },
@@ -164,45 +163,6 @@
       "cpu": "CPU"
     },
     "leave": "Deixar de receber estes alertas"
-  },
-  "billing": {
-    "go": "Ir para faturamento",
-    "nothing_deleted": "Nada do que você tem é apagado por um pagamento pendente.",
-    "card_refused": {
-      "subject": "Não conseguimos cobrar sua assinatura",
-      "detail": "O banco respondeu: {reason}.",
-      "retry": "Tentaremos novamente em {date}.",
-      "change": "Você pode trocar o cartão em faturamento."
-    },
-    "plan_ended": {
-      "subject": "Seu plano terminou por falta de pagamento",
-      "detail": "Seus projetos continuam funcionando nos seus servidores. A plataforma continua trabalhando com o que você mantém no plano gratuito; os demais podem ser vistos, ter seus backups baixados ou ser excluídos. Assine novamente em faturamento quando quiser."
-    },
-    "plan_cancelled": {
-      "subject": "Seu plano terminou como você pediu",
-      "detail": "O período pago terminou e a assinatura não foi renovada. Seus projetos continuam funcionando nos seus servidores. A plataforma continua trabalhando com o que você mantém no plano gratuito; os demais podem ser vistos, ter seus backups baixados ou ser excluídos. Assine novamente em faturamento quando quiser."
-    },
-    "copies_ending": {
-      "subject": "Seus backups remotos serão excluídos em breve",
-      "detail": "Seu plano terminou e os backups guardados fora dos seus servidores serão excluídos em {date}. Baixe-os antes se precisar, ou reative o plano para mantê-los."
-    },
-    "copies_deleted": {
-      "subject": "Seus backups remotos foram excluídos",
-      "detail": "Passaram-se 90 dias desde o fim do seu plano. Os backups nos seus próprios servidores continuam intactos."
-    },
-    "declines": {
-      "insufficient_funds": "o cartão não tem saldo suficiente",
-      "stolen_card": "o cartão consta como roubado",
-      "lost_card": "o cartão consta como perdido",
-      "invalid_cvv": "o código de segurança está incorreto",
-      "expired_card": "o cartão está vencido",
-      "invalid_card": "o cartão não é válido",
-      "invalid_transaction": "a operação não é válida",
-      "issuer_not_available": "o banco não está disponível agora",
-      "contact_issuer": "o banco pede que você entre em contato",
-      "authentication_required": "o banco pediu para confirmar a cobrança",
-      "generic": "o pagamento foi recusado"
-    }
   },
   "audience": {
     "invitation": {

@@ -8,7 +8,6 @@
     "environment": "AMBIENTE",
     "backup": "BACKUP",
     "update": "AGGIORNAMENTO",
-    "billing": "FATTURAZIONE",
     "account": "ACCOUNT",
     "test": "TEST"
   },
@@ -164,45 +163,6 @@
       "cpu": "CPU"
     },
     "leave": "Non ricevere più questi avvisi"
-  },
-  "billing": {
-    "go": "Vai alla fatturazione",
-    "nothing_deleted": "Per un pagamento in sospeso non viene eliminato nulla di ciò che hai.",
-    "card_refused": {
-      "subject": "Non siamo riusciti ad addebitare il tuo abbonamento",
-      "detail": "La tua banca ha risposto: {reason}.",
-      "retry": "Riproveremo il {date}.",
-      "change": "Puoi cambiare la carta dalla fatturazione."
-    },
-    "plan_ended": {
-      "subject": "Il tuo piano è terminato per mancato pagamento",
-      "detail": "I tuoi progetti continuano a funzionare sui tuoi server. La piattaforma continua a lavorare su quello che mantieni nel piano gratuito; gli altri si possono consultare, scaricarne i backup o eliminarli. Abbonati di nuovo dalla fatturazione quando vuoi."
-    },
-    "plan_cancelled": {
-      "subject": "Il tuo piano è terminato come hai chiesto",
-      "detail": "Il periodo pagato è finito e l'abbonamento non è stato rinnovato. I tuoi progetti continuano a funzionare sui tuoi server. La piattaforma continua a lavorare su quello che mantieni nel piano gratuito; gli altri si possono consultare, scaricarne i backup o eliminarli. Abbonati di nuovo dalla fatturazione quando vuoi."
-    },
-    "copies_ending": {
-      "subject": "I tuoi backup remoti verranno eliminati a breve",
-      "detail": "Il tuo piano è terminato e i backup conservati fuori dai tuoi server verranno eliminati il {date}. Scaricali prima se ti servono, oppure riattiva il piano per conservarli."
-    },
-    "copies_deleted": {
-      "subject": "I tuoi backup remoti sono stati eliminati",
-      "detail": "Sono passati novanta giorni dalla fine del tuo piano. I backup sui tuoi server non sono stati toccati."
-    },
-    "declines": {
-      "insufficient_funds": "la carta non ha fondi sufficienti",
-      "stolen_card": "la carta è stata segnalata come rubata",
-      "lost_card": "la carta è stata segnalata come smarrita",
-      "invalid_cvv": "il codice di sicurezza è errato",
-      "expired_card": "la carta è scaduta",
-      "invalid_card": "la carta non è valida",
-      "invalid_transaction": "la transazione non è valida",
-      "issuer_not_available": "la banca al momento non è disponibile",
-      "contact_issuer": "la banca chiede di contattarla",
-      "authentication_required": "la banca ha chiesto di confermare l'addebito",
-      "generic": "il pagamento è stato rifiutato"
-    }
   },
   "audience": {
     "invitation": {

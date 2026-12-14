@@ -133,8 +133,7 @@
         "title": "Storage",
         "body": "What this machine's disk holds, project by project.",
         "points": [
-          "Database, files and the backups kept here",
-          "Backups already off the server are shown under Billing"
+          "Database, files and the backups kept here"
         ]
       },
       "updates": {

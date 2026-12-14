@@ -133,8 +133,7 @@
         "title": "Armazenamento",
         "body": "O que o disco desta máquina guarda, projeto por projeto.",
         "points": [
-          "Base de dados, arquivos e os backups guardados aqui",
-          "Os backups que já estão fora do servidor aparecem em Faturamento"
+          "Base de dados, arquivos e os backups guardados aqui"
         ]
       },
       "updates": {

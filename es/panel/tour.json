@@ -133,8 +133,7 @@
         "title": "Almacenamiento",
         "body": "Lo que ocupa el disco de esta máquina, proyecto por proyecto.",
         "points": [
-          "Base de datos, archivos y copias guardadas aquí",
-          "Las copias que ya están fuera del servidor se ven en Facturación"
+          "Base de datos, archivos y copias guardadas aquí"
         ]
       },
       "updates": {

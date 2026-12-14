@@ -72,7 +72,7 @@
     "saved": "Saved.",
     "saveFailed": "Could not save the name.",
     "delete": "Delete organization",
-    "deleteHint": "Permanent. Move or delete its projects and servers first — the deletion is refused while any remain. A paid plan ends at that moment and is not renewed; a charge from the last 14 days can be refunded as the refund policy says.",
+    "deleteHint": "Permanent. Move or delete its projects and servers first — the deletion is refused while any remain.",
     "deleteConfirm": "Type {{name}} to confirm",
     "deleteFailed": "Could not delete it. It probably still holds projects or servers."
   },
@@ -102,7 +102,7 @@
     "subtitle": "Where a copy of every backup is kept off your servers, and what each project takes up.",
     "locations": "Locations",
     "locationsHint": "Every copy is kept in each active location.",
-    "noLocations": "Your plan keeps backups on your servers only. Locations off them come with a paid plan.",
+    "noLocations": "Backups are kept on your servers only.",
     "location": "Location {{position}}",
     "state": {
       "active": "Active",
@@ -110,10 +110,9 @@
       "notBuilt": "Coming soon"
     },
     "why": {
-      "notBought": "An additional copy of every backup in another region. Added from Billing.",
+      "notBought": "An additional copy of every backup in another region.",
       "notBuilt": "Coming soon."
     },
-    "buy": "Add in Billing",
     "left": "{{left}} free",
     "empty": "No backups here yet.",
     "configured": "Configured",
@@ -178,18 +177,12 @@
     "formerUser": "A deleted account",
     "formerMember": "A former member",
     "backup": "backup {{id}}",
-    "freePlan": "Free plan",
-    "periods": {
-      "monthly": "monthly",
-      "yearly": "yearly"
-    },
     "modes": {
       "production": "production",
       "development": "development"
     },
     "subjects": {
-      "organization": "The organization",
-      "subscription": "Subscription"
+      "organization": "The organization"
     },
     "actors": {
       "agent": "Server {{id}}",
@@ -242,15 +235,6 @@
       "console": {
         "production_opened": "Production console opened",
         "policy_changed": "Production console policy changed"
-      },
-      "billing": {
-        "subscribed": "Subscribed",
-        "plan_changed": "Plan changed",
-        "add_ons_changed": "Add-ons changed",
-        "canceled": "Subscription canceled",
-        "resumed": "Subscription resumed",
-        "card_replaced": "Card replaced",
-        "profile_saved": "Billing details updated"
       },
       "server": {
         "enrolled": "Server registered",

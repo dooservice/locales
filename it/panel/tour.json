@@ -133,8 +133,7 @@
         "title": "Spazio",
         "body": "Cosa contiene il disco di questa macchina, progetto per progetto.",
         "points": [
-          "Database, file e i backup conservati qui",
-          "I backup già fuori dal server sono in Fatturazione"
+          "Database, file e i backup conservati qui"
         ]
       },
       "updates": {

@@ -76,7 +76,7 @@
     "saved": "Salvato.",
     "saveFailed": "Impossibile salvare il nome.",
     "delete": "Elimina organizzazione",
-    "deleteHint": "Definitivo. Prima sposta o elimina i suoi progetti e server: finché ne restano, l'eliminazione viene rifiutata. Un piano a pagamento termina in quel momento e non si rinnova; un addebito degli ultimi 14 giorni può essere rimborsato secondo la politica di rimborso.",
+    "deleteHint": "Definitivo. Prima sposta o elimina i suoi progetti e server: finché ne restano, l'eliminazione viene rifiutata.",
     "deleteConfirm": "Scrivi {{name}} per confermare",
     "deleteFailed": "Impossibile eliminarla. Probabilmente contiene ancora progetti o server."
   },
@@ -106,7 +106,7 @@
     "subtitle": "Dove si conserva una copia di ogni backup fuori dai tuoi server, e quanto occupa ogni progetto.",
     "locations": "Posizioni",
     "locationsHint": "Ogni copia viene conservata in ciascuna posizione attiva.",
-    "noLocations": "Il tuo piano conserva i backup solo sui tuoi server. Le posizioni esterne sono incluse nei piani a pagamento.",
+    "noLocations": "I backup restano solo sui tuoi server.",
     "location": "Posizione {{position}}",
     "state": {
       "active": "Attiva",
@@ -114,10 +114,9 @@
       "notBuilt": "Prossimamente"
     },
     "why": {
-      "notBought": "Una copia aggiuntiva di ogni backup in un'altra regione. Si aggiunge da Fatturazione.",
+      "notBought": "Una copia aggiuntiva di ogni backup in un'altra regione.",
       "notBuilt": "Prossimamente."
     },
-    "buy": "Aggiungi in Fatturazione",
     "left": "{{left}} liberi",
     "empty": "Ancora nessun backup qui.",
     "configured": "Configurato",
@@ -184,18 +183,12 @@
     "formerUser": "Un account eliminato",
     "formerMember": "Un ex membro",
     "backup": "backup {{id}}",
-    "freePlan": "Piano gratuito",
-    "periods": {
-      "monthly": "mensile",
-      "yearly": "annuale"
-    },
     "modes": {
       "production": "produzione",
       "development": "sviluppo"
     },
     "subjects": {
-      "organization": "L’organizzazione",
-      "subscription": "Abbonamento"
+      "organization": "L’organizzazione"
     },
     "actors": {
       "agent": "Server {{id}}",
@@ -248,15 +241,6 @@
       "console": {
         "production_opened": "Console di produzione aperta",
         "policy_changed": "Regola della console di produzione modificata"
-      },
-      "billing": {
-        "subscribed": "Abbonamento sottoscritto",
-        "plan_changed": "Piano modificato",
-        "add_ons_changed": "Extra modificati",
-        "canceled": "Abbonamento disdetto",
-        "resumed": "Abbonamento ripreso",
-        "card_replaced": "Carta sostituita",
-        "profile_saved": "Dati di fatturazione aggiornati"
       },
       "server": {
         "enrolled": "Server registrato",
