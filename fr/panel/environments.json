@@ -21,6 +21,7 @@
     "stopped": "Arrêté",
     "starting": "Démarrage",
     "stopping": "Arrêt en cours",
+    "restarting": "Redémarrage",
     "provisioning": "Provisionnement",
     "failed": "Échec"
   },
@@ -46,10 +47,12 @@
     "updated": "Mis à jour",
     "start": "Démarrer",
     "stop": "Arrêter",
+    "restart": "Redémarrer",
     "clone": "Cloner",
     "rebuild": "Reconstruire",
     "startFailed": "Échec du démarrage",
     "stopFailed": "Échec de l'arrêt",
+    "restartFailed": "Échec du redémarrage",
     "rebuildFailed": "Échec de la reconstruction",
     "rebuildDialog": {
       "title": "Reconstruire l'environnement ?",

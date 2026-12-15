@@ -21,6 +21,7 @@
     "stopped": "Gestoppt",
     "starting": "Startet",
     "stopping": "Wird gestoppt",
+    "restarting": "Startet neu",
     "provisioning": "Wird eingerichtet",
     "failed": "Fehlgeschlagen"
   },
@@ -46,10 +47,12 @@
     "updated": "Aktualisiert",
     "start": "Starten",
     "stop": "Stoppen",
+    "restart": "Neu starten",
     "clone": "Klonen",
     "rebuild": "Neu aufbauen",
     "startFailed": "Start fehlgeschlagen",
     "stopFailed": "Stoppen fehlgeschlagen",
+    "restartFailed": "Neustart fehlgeschlagen",
     "rebuildFailed": "Neuaufbau fehlgeschlagen",
     "rebuildDialog": {
       "title": "Umgebung neu aufbauen?",

@@ -21,6 +21,7 @@
     "stopped": "Detenido",
     "starting": "Iniciando",
     "stopping": "Deteniéndose",
+    "restarting": "Reiniciando",
     "provisioning": "Aprovisionando",
     "failed": "Fallido"
   },
@@ -46,10 +47,12 @@
     "updated": "Actualizado",
     "start": "Iniciar",
     "stop": "Detener",
+    "restart": "Reiniciar",
     "clone": "Clonar",
     "rebuild": "Reconstruir",
     "startFailed": "Error al iniciar",
     "stopFailed": "Error al detener",
+    "restartFailed": "Error al reiniciar",
     "rebuildFailed": "Error al reconstruir",
     "rebuildDialog": {
       "title": "¿Reconstruir entorno?",

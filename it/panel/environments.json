@@ -21,6 +21,7 @@
     "stopped": "Fermo",
     "starting": "Avvio in corso",
     "stopping": "Arresto in corso",
+    "restarting": "Riavvio in corso",
     "provisioning": "Creazione in corso",
     "failed": "Errore"
   },
@@ -46,10 +47,12 @@
     "updated": "Aggiornato",
     "start": "Avvia",
     "stop": "Ferma",
+    "restart": "Riavvia",
     "clone": "Clona",
     "rebuild": "Ricrea",
     "startFailed": "Avvio non riuscito",
     "stopFailed": "Arresto non riuscito",
+    "restartFailed": "Riavvio non riuscito",
     "rebuildFailed": "Ricreazione non riuscita",
     "rebuildDialog": {
       "title": "Ricreare l'ambiente?",

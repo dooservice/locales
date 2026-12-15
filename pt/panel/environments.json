@@ -21,6 +21,7 @@
     "stopped": "Parado",
     "starting": "Iniciando",
     "stopping": "Parando",
+    "restarting": "Reiniciando",
     "provisioning": "Provisionando",
     "failed": "Falhou"
   },
@@ -46,10 +47,12 @@
     "updated": "Atualizado",
     "start": "Iniciar",
     "stop": "Parar",
+    "restart": "Reiniciar",
     "clone": "Clonar",
     "rebuild": "Reconstruir",
     "startFailed": "Falha ao iniciar",
     "stopFailed": "Falha ao parar",
+    "restartFailed": "Falha ao reiniciar",
     "rebuildFailed": "Falha ao reconstruir",
     "rebuildDialog": {
       "title": "Reconstruir o ambiente?",

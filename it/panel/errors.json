@@ -221,6 +221,7 @@
   "repository_not_found": "Il repository non è stato trovato, oppure il server non riesce a vederlo.",
   "git_failed": "Git non è riuscito a completare l'operazione sul server.",
   "git_config_refused": "Le impostazioni Git del repository sul server contengono chiavi non consentite: {{keys}}. Rimuovile e riprova.",
+  "restart_unsupported": "L'agente di questo server non può ancora riavviare gli ambienti. Si aggiorna da solo nella prossima finestra.",
   "gitd_unavailable": "Il servizio Git del server non risponde. Riprova a breve.",
   "image_pull_failed": "Il server non è riuscito a scaricare l'immagine di cui ha bisogno.",
   "server_failure": "Il server non è riuscito a completare l'operazione.",

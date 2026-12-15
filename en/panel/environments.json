@@ -21,6 +21,7 @@
     "stopped": "Stopped",
     "starting": "Starting",
     "stopping": "Stopping",
+    "restarting": "Restarting",
     "provisioning": "Provisioning",
     "failed": "Failed"
   },
@@ -46,10 +47,12 @@
     "updated": "Updated",
     "start": "Start",
     "stop": "Stop",
+    "restart": "Restart",
     "clone": "Clone",
     "rebuild": "Rebuild",
     "startFailed": "Start failed",
     "stopFailed": "Stop failed",
+    "restartFailed": "Restart failed",
     "rebuildFailed": "Rebuild failed",
     "rebuildDialog": {
       "title": "Rebuild environment?",
