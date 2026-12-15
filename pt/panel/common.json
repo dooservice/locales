@@ -1,6 +1,5 @@
 {
   "cancel": "Cancelar",
-  "save": "Salvar",
   "retry": "Tentar novamente",
   "create": "Criar",
   "delete": "Excluir",
@@ -8,15 +7,11 @@
   "confirm": "Confirmar",
   "loading": "Carregando…",
   "loadMore": "Carregar mais",
-  "comingSoon": "Em breve",
   "optional": "opcional",
   "settings": "Configurações",
   "signOut": "Sair",
   "darkMode": "Modo escuro",
   "lightMode": "Modo claro",
-  "actions": {
-    "open": "Abrir"
-  },
   "copy": "Copiar",
   "copied": "Copiado",
   "aria": {

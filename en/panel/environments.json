@@ -238,20 +238,6 @@
       "updated": "Updated"
     }
   },
-  "exposure": {
-    "title": "Publish on the internet",
-    "explanation": "This server is on the customer's network, so its environments only answer inside it. Published, the same domain answers from outside too, without changing anything in their network.",
-    "on": "Published",
-    "expose": "Publish on the internet",
-    "withdraw": "Stop publishing",
-    "exposed": "This environment now answers from the internet",
-    "withdrawn": "This environment answers on the customer's network only again",
-    "failed": "It could not be changed",
-    "tlsStaysHere": "The certificate and its private key never leave this server: traffic is encrypted end to end and nothing opens it on the way.",
-    "nothingDialsIn": "No port has to be opened on the customer's router and nothing changes in their network: the server reaches out.",
-    "unavailable": "Publishing is not available right now. Try again in a few minutes; if it persists, get in touch.",
-    "whatIsVisible": "From outside, only the name asked for, the time and the visitor's address are visible; not the contents."
-  },
   "image": {
     "current": "Odoo {{version}} · {{current}} ✓",
     "available": "Odoo {{version}} · {{current}} → {{available}} available",

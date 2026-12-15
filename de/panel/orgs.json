@@ -6,9 +6,7 @@
     "viewer": "Betrachter"
   },
   "switcher": {
-    "label": "Organisation",
-    "personal": "Persönlich",
-    "switchTo": "Wechseln zu"
+    "label": "Organisation"
   },
   "create": {
     "action": "Erstellen",

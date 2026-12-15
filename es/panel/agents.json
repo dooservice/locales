@@ -70,31 +70,23 @@
     "cancel": "Cancelar"
   },
   "detail": {
-    "notFound": "Ese servidor no está en esta organización.",
     "overview": "Resumen",
     "settings": "Configuración",
-    "status": "Estado",
-    "lastSeen": "Última señal",
     "never": "Nunca",
     "identifier": "Identificador",
     "region": "Región",
     "address": "Dirección",
     "noAddress": "Aún sin reportar",
-    "ownership": "Tipo",
     "uptime": "En marcha",
     "registered": "Registrado",
-    "resources": "Recursos",
     "cpu": "CPU",
     "noTelemetry": "No hay datos mientras el servidor está desconectado.",
     "uptimeDays": "{{days}}d {{hours}}h",
     "uptimeHours": "{{hours}}h",
-    "lastBackup": "Última copia {{when}}",
-    "lastBackupFailed": "La última copia falló {{when}}",
     "noBackups": "Todavía sin copias",
     "alerts": "Alertas",
     "installing": "Instalando el agente…",
-    "storage": "Almacenamiento",
-    "agentVersion": "Versión del agente"
+    "storage": "Almacenamiento"
   },
   "network": {
     "title": "Red y dominio del servidor",
@@ -209,16 +201,6 @@
     "unknownVersion": "versión anterior a 1.85.0",
     "waiting": "Actualizando… la versión cambiará aquí cuando el servidor vuelva a reportar.",
     "now": "Actualizar a {{latest}}",
-    "state": {
-      "current": "Agente al día ({{version}})",
-      "currentDetail": "Se actualiza solo dentro de su horario de mantenimiento.",
-      "available": "Hay una versión nueva del agente: {{latest}}",
-      "availableDetail": "Este servidor la instalará solo en su horario de mantenimiento; puedes adelantarlo.",
-      "required": "Este agente ({{version}}) tiene que actualizarse",
-      "requiredDetail": "La plataforma ya no le envía trabajos hasta que pase a {{latest}}. Tus instancias siguen funcionando. Si es anterior a 1.85.0, ejecuta una vez en el servidor: curl -fsSL https://get.dooservice.sh/update.sh | sudo bash",
-      "failedDetail": "Instaló {{failed}}, no arrancó bien y volvió a la versión anterior por su cuenta. Revisa journalctl -u dooservice-agent-update y vuelve a intentarlo.",
-      "failed": "No se pudo pasar a {{failed}}; sigue en {{version}}"
-    },
     "badgeRequired": "Actualizar agente"
   },
   "gitd": {
@@ -251,11 +233,7 @@
     "outdated": "Por actualizar en el horario de mantenimiento: {{names}}",
     "pendingImage_one": "{{count}} entorno tiene una imagen nueva de Odoo: la tomará en su próximo despliegue",
     "pendingImage_other": "{{count}} entornos tienen una imagen nueva de Odoo: la tomarán en su próximo despliegue",
-    "early": "Recibir las actualizaciones antes",
-    "earlyHint": "Este servidor recibe cada plataforma nueva justo después de nuestros propios servidores, antes que el resto.",
-    "earlyFailed": "No se pudo cambiar",
     "details": "Detalles",
-    "pieceNext": "→ {{pinned}} en el horario de mantenimiento",
     "piece": {
       "postgres": "PostgreSQL",
       "traefik": "Proxy",

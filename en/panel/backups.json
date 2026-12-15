@@ -1,5 +1,4 @@
 {
-  "title": "Backups",
   "create": "Create backup",
   "upload": "Upload",
   "download": "Download",
@@ -19,7 +18,6 @@
   "type": "Type",
   "status": "Status",
   "size": "Size",
-  "description": "Description",
   "statuses": {
     "completed": "Completed",
     "in_progress": "In progress",
@@ -49,15 +47,6 @@
     "imported": "Backup imported",
     "importedDesc": "The backup is now available in the list.",
     "failed": "Upload failed"
-  },
-  "schedule": {
-    "title": "Automatic Backups",
-    "descEnabled": "Backups will run once a day at the configured time.",
-    "descDisabled": "Enable to configure a recurring daily backup.",
-    "runAt": "Run at",
-    "saved": "Backup schedule saved",
-    "saveFailed": "Failed to save schedule",
-    "save": "Save schedule"
   },
   "restoreDialog": {
     "title": "Restore backup",

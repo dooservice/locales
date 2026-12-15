@@ -1,5 +1,4 @@
 {
-  "title": "Copias de seguridad",
   "create": "Crear copia de seguridad",
   "upload": "Subir",
   "download": "Descargar",
@@ -19,7 +18,6 @@
   "type": "Tipo",
   "status": "Estado",
   "size": "Tamaño",
-  "description": "Descripción",
   "statuses": {
     "completed": "Completada",
     "in_progress": "En curso",
@@ -49,15 +47,6 @@
     "imported": "Copia importada",
     "importedDesc": "La copia de seguridad ya está disponible en la lista.",
     "failed": "Error al subir"
-  },
-  "schedule": {
-    "title": "Copias automáticas",
-    "descEnabled": "Las copias se ejecutarán una vez al día a la hora configurada.",
-    "descDisabled": "Activa para configurar una copia diaria recurrente.",
-    "runAt": "Ejecutar a las",
-    "saved": "Programación de copias guardada",
-    "saveFailed": "Error al guardar la programación",
-    "save": "Guardar programación"
   },
   "restoreDialog": {
     "title": "Restaurar copia de seguridad",

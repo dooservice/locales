@@ -70,31 +70,23 @@
     "cancel": "Annulla"
   },
   "detail": {
-    "notFound": "Quel server non è in questa organizzazione.",
     "overview": "Panoramica",
     "settings": "Impostazioni",
-    "status": "Stato",
-    "lastSeen": "Ultimo contatto",
     "never": "Mai",
     "identifier": "Identificativo",
     "region": "Regione",
     "address": "Indirizzo",
     "noAddress": "Non ancora segnalato",
-    "ownership": "Tipo",
     "uptime": "Attivo da",
     "registered": "Registrato",
-    "resources": "Risorse",
     "cpu": "CPU",
     "noTelemetry": "Nessun dato mentre questo server è offline.",
     "uptimeDays": "{{days}} g {{hours}} h",
     "uptimeHours": "{{hours}} h",
-    "lastBackup": "Ultimo backup {{when}}",
-    "lastBackupFailed": "Ultimo backup non riuscito {{when}}",
     "noBackups": "Ancora nessun backup",
     "alerts": "Avvisi",
     "installing": "Installazione dell'agente…",
-    "storage": "Spazio",
-    "agentVersion": "Versione dell'agente"
+    "storage": "Spazio"
   },
   "network": {
     "title": "Rete e dominio del server",
@@ -209,16 +201,6 @@
     "unknownVersion": "una versione precedente alla 1.85.0",
     "waiting": "Aggiornamento in corso… la versione qui cambia quando il server torna a rispondere.",
     "now": "Aggiorna a {{latest}}",
-    "state": {
-      "current": "Agente aggiornato ({{version}})",
-      "currentDetail": "Si aggiorna da solo nelle sue ore di manutenzione.",
-      "available": "È disponibile una nuova versione dell'agente: {{latest}}",
-      "availableDetail": "Questo server la installerà da solo nelle sue ore di manutenzione; puoi farlo ora.",
-      "required": "Questo agente ({{version}}) deve essere aggiornato",
-      "requiredDetail": "La piattaforma non gli invia lavori finché non passa a {{latest}}. Le tue istanze continuano a funzionare. Se è precedente alla 1.85.0, esegui una volta sul server: curl -fsSL https://get.dooservice.sh/update.sh | sudo bash",
-      "failedDetail": "Ha installato {{failed}}, non si è avviato correttamente ed è tornato da solo alla versione precedente. Controlla journalctl -u dooservice-agent-update e riprova.",
-      "failed": "Impossibile passare a {{failed}}; resta su {{version}}"
-    },
     "badgeRequired": "Aggiorna agente"
   },
   "gitd": {
@@ -254,11 +236,7 @@
     "pendingImage_one": "{{count}} ambiente ha una nuova immagine di Odoo: la prende al prossimo deploy",
     "pendingImage_other": "{{count}} ambienti hanno una nuova immagine di Odoo: la prendono al prossimo deploy",
     "pendingImage_many": "{{count}} ambienti hanno una nuova immagine di Odoo: la prendono al prossimo deploy",
-    "early": "Ricevi gli aggiornamenti prima",
-    "earlyHint": "Questo server riceve ogni nuova piattaforma subito dopo i nostri server, prima di tutti gli altri.",
-    "earlyFailed": "Impossibile modificarlo",
     "details": "Dettagli",
-    "pieceNext": "→ {{pinned}} nelle ore di manutenzione",
     "piece": {
       "postgres": "PostgreSQL",
       "traefik": "Proxy",

@@ -38,14 +38,6 @@
     "firstDeploy": "Le premier déploiement apparaîtra ici",
     "alerts": "Alertes"
   },
-  "deployKey": {
-    "title": "Clé de déploiement du dépôt",
-    "instruction": "Ajoutez cette clé à votre dépôt dans Settings → Deploy keys.",
-    "regenerate": "Régénérer",
-    "empty": "Aucune clé de déploiement pour l'instant. Générez-en une pour donner à ce projet un accès SSH en lecture à votre dépôt.",
-    "generate": "Générer une clé de déploiement",
-    "generateFailed": "Impossible de générer la clé"
-  },
   "provisionFailed": "Échec du provisionnement",
   "validation": {
     "nameRequired": "Le nom du projet est obligatoire",
@@ -116,20 +108,11 @@
   "resources": {
     "title": "Workers de production",
     "hint": "Le nombre de requêtes qu'Odoo traite en même temps. Un seul suffit pour développer ; deux ou plus pour servir des clients.",
-    "workers": "{{count}} worker",
     "workers_other": "{{count}} workers",
-    "gb": "{{value}} Go",
     "memory": "Mémoire réservée",
-    "noRoom": "Plus de place sur le serveur choisi",
     "free": "{{server}} dispose de {{value}} Go.",
     "unreported": "{{server}} n'a pas encore indiqué sa mémoire.",
-    "changeable": "Vous pourrez l'augmenter plus tard depuis l'onglet Ressources du projet.",
-    "tier": {
-      "1": "Développement",
-      "2": "Production légère",
-      "4": "Production standard",
-      "8": "Fort trafic"
-    }
+    "changeable": "Vous pourrez l'augmenter plus tard depuis l'onglet Ressources du projet."
   },
   "alerts": {
     "title": "Alertes du projet",

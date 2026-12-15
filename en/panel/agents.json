@@ -70,31 +70,23 @@
     "cancel": "Cancel"
   },
   "detail": {
-    "notFound": "That server is not in this organization.",
     "overview": "Overview",
     "settings": "Settings",
-    "status": "Status",
-    "lastSeen": "Last heard from",
     "never": "Never",
     "identifier": "Identifier",
     "region": "Region",
     "address": "Address",
     "noAddress": "Not reported yet",
-    "ownership": "Kind",
     "uptime": "Up for",
     "registered": "Registered",
-    "resources": "Resources",
     "cpu": "CPU",
     "noTelemetry": "Nothing reported while this server is offline.",
     "uptimeDays": "{{days}}d {{hours}}h",
     "uptimeHours": "{{hours}}h",
-    "lastBackup": "Last backup {{when}}",
-    "lastBackupFailed": "Last backup failed {{when}}",
     "noBackups": "No backups yet",
     "alerts": "Alerts",
     "installing": "Installing the agent…",
-    "storage": "Storage",
-    "agentVersion": "Agent version"
+    "storage": "Storage"
   },
   "network": {
     "title": "Server network and domain",
@@ -209,16 +201,6 @@
     "unknownVersion": "a version older than 1.85.0",
     "waiting": "Updating… the version here changes when the server reports again.",
     "now": "Update to {{latest}}",
-    "state": {
-      "current": "Agent up to date ({{version}})",
-      "currentDetail": "It updates itself within its maintenance hours.",
-      "available": "A new agent version is out: {{latest}}",
-      "availableDetail": "This server will install it on its own in its maintenance hours; you can do it now.",
-      "required": "This agent ({{version}}) must be updated",
-      "requiredDetail": "The platform sends it no work until it moves to {{latest}}. Your instances keep running. If it is older than 1.85.0, run this once on the server: curl -fsSL https://get.dooservice.sh/update.sh | sudo bash",
-      "failedDetail": "It installed {{failed}}, it did not start properly and went back to the previous version on its own. Check journalctl -u dooservice-agent-update and try again.",
-      "failed": "Could not move to {{failed}}; still on {{version}}"
-    },
     "badgeRequired": "Update agent"
   },
   "gitd": {
@@ -251,11 +233,7 @@
     "outdated": "To update in the maintenance hours: {{names}}",
     "pendingImage_one": "{{count}} environment has a new Odoo image: it takes it at its next deploy",
     "pendingImage_other": "{{count}} environments have a new Odoo image: they take it at their next deploy",
-    "early": "Get updates earlier",
-    "earlyHint": "This server gets each new platform right after our own servers, before everybody else.",
-    "earlyFailed": "Could not change it",
     "details": "Details",
-    "pieceNext": "→ {{pinned}} in the maintenance hours",
     "piece": {
       "postgres": "PostgreSQL",
       "traefik": "Proxy",

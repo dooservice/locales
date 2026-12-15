@@ -1,5 +1,4 @@
 {
-  "title": "Sauvegardes",
   "create": "Créer une sauvegarde",
   "upload": "Importer",
   "download": "Télécharger",
@@ -19,7 +18,6 @@
   "type": "Type",
   "status": "Statut",
   "size": "Taille",
-  "description": "Description",
   "statuses": {
     "completed": "Terminée",
     "in_progress": "En cours",
@@ -49,15 +47,6 @@
     "imported": "Sauvegarde importée",
     "importedDesc": "La sauvegarde est maintenant disponible dans la liste.",
     "failed": "Échec de l'import"
-  },
-  "schedule": {
-    "title": "Sauvegardes automatiques",
-    "descEnabled": "Les sauvegardes s'exécuteront une fois par jour à l'heure configurée.",
-    "descDisabled": "Activez pour configurer une sauvegarde quotidienne.",
-    "runAt": "Exécuter à",
-    "saved": "Planification des sauvegardes enregistrée",
-    "saveFailed": "Impossible d'enregistrer la planification",
-    "save": "Enregistrer la planification"
   },
   "restoreDialog": {
     "title": "Restaurer une sauvegarde",

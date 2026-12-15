@@ -238,20 +238,6 @@
       "updated": "Aktualisiert"
     }
   },
-  "exposure": {
-    "title": "Im Internet veröffentlichen",
-    "explanation": "Dieser Server steht im Netzwerk des Kunden, daher antworten seine Umgebungen nur dort. Veröffentlicht antwortet dieselbe Domain auch von außen, ohne dass sich in seinem Netzwerk etwas ändert.",
-    "on": "Veröffentlicht",
-    "expose": "Im Internet veröffentlichen",
-    "withdraw": "Veröffentlichung beenden",
-    "exposed": "Diese Umgebung antwortet jetzt aus dem Internet",
-    "withdrawn": "Diese Umgebung antwortet wieder nur im Netzwerk des Kunden",
-    "failed": "Konnte nicht geändert werden",
-    "tlsStaysHere": "Das Zertifikat und sein privater Schlüssel verlassen diesen Server nie: Der Datenverkehr ist Ende-zu-Ende verschlüsselt und unterwegs öffnet ihn niemand.",
-    "nothingDialsIn": "Am Router des Kunden muss kein Port geöffnet werden und in seinem Netzwerk ändert sich nichts: Der Server baut die Verbindung nach außen auf.",
-    "unavailable": "Veröffentlichen ist gerade nicht möglich. Versuch es in ein paar Minuten noch einmal; wenn es so bleibt, melde dich bei uns.",
-    "whatIsVisible": "Von außen sind nur der angefragte Name, die Uhrzeit und die Adresse des Besuchers sichtbar, nicht die Inhalte."
-  },
   "image": {
     "current": "Odoo {{version}} · {{current}} ✓",
     "available": "Odoo {{version}} · {{current}} → {{available}} verfügbar",

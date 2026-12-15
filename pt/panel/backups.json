@@ -1,5 +1,4 @@
 {
-  "title": "Backups",
   "create": "Criar backup",
   "upload": "Enviar",
   "download": "Baixar",
@@ -19,7 +18,6 @@
   "type": "Tipo",
   "status": "Status",
   "size": "Tamanho",
-  "description": "Descrição",
   "statuses": {
     "completed": "Concluído",
     "in_progress": "Em andamento",
@@ -49,15 +47,6 @@
     "imported": "Backup importado",
     "importedDesc": "O backup já está disponível na lista.",
     "failed": "Falha no envio"
-  },
-  "schedule": {
-    "title": "Backups automáticos",
-    "descEnabled": "Os backups serão executados uma vez por dia no horário configurado.",
-    "descDisabled": "Ative para configurar um backup diário recorrente.",
-    "runAt": "Executar às",
-    "saved": "Agendamento de backup salvo",
-    "saveFailed": "Não foi possível salvar o agendamento",
-    "save": "Salvar agendamento"
   },
   "restoreDialog": {
     "title": "Restaurar backup",

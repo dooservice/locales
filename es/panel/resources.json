@@ -1,6 +1,4 @@
 {
-  "title": "Almacenamiento",
-  "gb": "{{value}} GB",
   "empty": "Todavía sin mediciones. Los servidores reportan lo que almacenan en cada latido.",
   "unreachable": "No se pudo leer tu consumo.",
   "storage": {
@@ -83,13 +81,6 @@
     "title": "Cómo ha crecido",
     "hint": "Cuánto ocupa cada entorno, día a día. {{count}} días de historia.",
     "tooEarly": "Todavía no hay suficiente historia para una tendencia. Vuelve mañana: se guarda un punto por día."
-  },
-  "summary": {
-    "perMonth": "/mes",
-    "breakdown": "Ver el proyecto",
-    "breakdown_other": "Ver los {{count}} proyectos",
-    "environments": "{{count}} entorno",
-    "environments_other": "{{count}} entornos"
   },
   "disk": {
     "title": "Disco",

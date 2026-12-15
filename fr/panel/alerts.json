@@ -2,7 +2,6 @@
   "title": "Alertes",
   "open": "{{count}} problème en cours",
   "open_other": "{{count}} problèmes en cours",
-  "seeHistory": "Voir l'historique",
   "deliveredTo": "envoyée à {{count}}",
   "notSent": "non envoyée",
   "notNotified": "Aucun e-mail n'est parti. En général, le serveur n'a pas d'e-mail configuré.",

@@ -1,6 +1,5 @@
 {
   "cancel": "Cancel",
-  "save": "Save",
   "retry": "Retry",
   "create": "Create",
   "delete": "Delete",
@@ -8,15 +7,11 @@
   "confirm": "Confirm",
   "loading": "Loading…",
   "loadMore": "Load more",
-  "comingSoon": "Coming soon",
   "optional": "optional",
   "settings": "Settings",
   "signOut": "Sign Out",
   "darkMode": "Dark mode",
   "lightMode": "Light mode",
-  "actions": {
-    "open": "Open"
-  },
   "copy": "Copy",
   "copied": "Copied",
   "aria": {

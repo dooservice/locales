@@ -38,14 +38,6 @@
     "firstDeploy": "El primer despliegue aparecerá aquí",
     "alerts": "Alertas"
   },
-  "deployKey": {
-    "title": "Clave de despliegue del repositorio",
-    "instruction": "Añade esta clave a tu repositorio en Ajustes → Claves de despliegue.",
-    "regenerate": "Regenerar",
-    "empty": "Sin clave de despliegue. Genera una para dar a este proyecto acceso SSH de lectura a tu repositorio.",
-    "generate": "Generar clave de despliegue",
-    "generateFailed": "Error al generar la clave"
-  },
   "provisionFailed": "Error al aprovisionar",
   "validation": {
     "nameRequired": "El nombre del proyecto es obligatorio",
@@ -116,20 +108,11 @@
   "resources": {
     "title": "Workers de producción",
     "hint": "Cuántos procesos atiende Odoo a la vez. 1 basta para desarrollar; 2 o más para atender clientes.",
-    "workers": "{{count}} worker",
     "workers_other": "{{count}} workers",
-    "gb": "{{value}} GB",
     "memory": "Memoria reservada",
-    "noRoom": "No cabe en el servidor elegido",
     "free": "{{server}} tiene {{value}} GB disponibles.",
     "unreported": "{{server}} todavía no ha reportado su memoria.",
-    "changeable": "Se puede subir después desde la pestaña Recursos del proyecto.",
-    "tier": {
-      "1": "Desarrollo",
-      "2": "Producción ligera",
-      "4": "Producción estándar",
-      "8": "Alto tráfico"
-    }
+    "changeable": "Se puede subir después desde la pestaña Recursos del proyecto."
   },
   "alerts": {
     "title": "Alertas del proyecto",

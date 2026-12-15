@@ -1,6 +1,4 @@
 {
-  "title": "Stockage",
-  "gb": "{{value}} Go",
   "empty": "Aucune mesure pour l'instant. Les serveurs indiquent ce qu'ils stockent à chaque signal de vie.",
   "unreachable": "Impossible de lire votre utilisation.",
   "storage": {
@@ -83,13 +81,6 @@
     "title": "Évolution",
     "hint": "Ce qu'occupe chaque environnement, jour après jour. {{count}} jours d'historique.",
     "tooEarly": "Pas encore assez d'historique pour dégager une tendance. Revenez demain : un point est conservé par jour."
-  },
-  "summary": {
-    "perMonth": "/mois",
-    "breakdown": "Voir le projet",
-    "breakdown_other": "Voir les {{count}} projets",
-    "environments": "{{count}} environnement",
-    "environments_other": "{{count}} environnements"
   },
   "disk": {
     "title": "Disque",

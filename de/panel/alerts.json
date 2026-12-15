@@ -2,7 +2,6 @@
   "title": "Alarme",
   "open": "{{count}} offenes Problem",
   "open_other": "{{count}} offene Probleme",
-  "seeHistory": "Verlauf anzeigen",
   "deliveredTo": "an {{count}} gesendet",
   "notSent": "nicht gesendet",
   "notNotified": "Es wurde keine E-Mail verschickt. Meist hat der Server keine E-Mail konfiguriert.",

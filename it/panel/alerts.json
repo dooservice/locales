@@ -3,7 +3,6 @@
   "open": "{{count}} problema aperto",
   "open_other": "{{count}} problemi aperti",
   "open_many": "{{count}} problemi aperti",
-  "seeHistory": "Vedi cronologia",
   "deliveredTo": "inviato a {{count}}",
   "notSent": "non inviato",
   "notNotified": "Non è partita nessuna email. Di solito il server non ha l'email configurata.",

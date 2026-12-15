@@ -6,9 +6,7 @@
     "viewer": "Leitor"
   },
   "switcher": {
-    "label": "Organização",
-    "personal": "Pessoal",
-    "switchTo": "Trocar para"
+    "label": "Organização"
   },
   "create": {
     "action": "Criar",

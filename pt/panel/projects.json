@@ -38,14 +38,6 @@
     "firstDeploy": "O primeiro deploy aparecerá aqui",
     "alerts": "Alertas"
   },
-  "deployKey": {
-    "title": "Chave de deploy do repositório",
-    "instruction": "Adicione esta chave ao seu repositório em Settings → Deploy keys.",
-    "regenerate": "Gerar novamente",
-    "empty": "Ainda não há chave de deploy. Gere uma para dar a este projeto acesso de leitura via SSH ao seu repositório.",
-    "generate": "Gerar chave de deploy",
-    "generateFailed": "Falha ao gerar a chave"
-  },
   "provisionFailed": "Falha no provisionamento",
   "validation": {
     "nameRequired": "O nome do projeto é obrigatório",
@@ -116,20 +108,11 @@
   "resources": {
     "title": "Workers de produção",
     "hint": "Quantas requisições o Odoo atende ao mesmo tempo. Um basta para desenvolver; dois ou mais para atender clientes.",
-    "workers": "{{count}} worker",
     "workers_other": "{{count}} workers",
-    "gb": "{{value}} GB",
     "memory": "Memória reservada",
-    "noRoom": "Não há espaço no servidor escolhido",
     "free": "{{server}} tem {{value}} GB disponíveis.",
     "unreported": "{{server}} ainda não informou a sua memória.",
-    "changeable": "Você pode aumentar depois na aba Recursos do projeto.",
-    "tier": {
-      "1": "Desenvolvimento",
-      "2": "Produção leve",
-      "4": "Produção padrão",
-      "8": "Tráfego alto"
-    }
+    "changeable": "Você pode aumentar depois na aba Recursos do projeto."
   },
   "alerts": {
     "title": "Alertas do projeto",

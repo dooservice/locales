@@ -1,6 +1,4 @@
 {
-  "title": "Speicherplatz",
-  "gb": "{{value}} GB",
   "empty": "Noch keine Messungen. Server melden bei jedem Heartbeat, was sie speichern.",
   "unreachable": "Deine Nutzung konnte nicht gelesen werden.",
   "storage": {
@@ -83,13 +81,6 @@
     "title": "Wie es gewachsen ist",
     "hint": "Was jede Umgebung Tag für Tag belegt. {{count}} Tage Verlauf.",
     "tooEarly": "Noch nicht genug Verlauf für einen Trend. Schau morgen wieder vorbei — pro Tag wird ein Punkt gespeichert."
-  },
-  "summary": {
-    "perMonth": "/Monat",
-    "breakdown": "Projekt ansehen",
-    "breakdown_other": "Alle {{count}} Projekte ansehen",
-    "environments": "{{count}} Umgebung",
-    "environments_other": "{{count}} Umgebungen"
   },
   "disk": {
     "title": "Festplatte",

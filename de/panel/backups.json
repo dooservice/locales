@@ -1,5 +1,4 @@
 {
-  "title": "Backups",
   "create": "Backup erstellen",
   "upload": "Hochladen",
   "download": "Herunterladen",
@@ -19,7 +18,6 @@
   "type": "Typ",
   "status": "Status",
   "size": "Größe",
-  "description": "Beschreibung",
   "statuses": {
     "completed": "Abgeschlossen",
     "in_progress": "Läuft",
@@ -49,15 +47,6 @@
     "imported": "Backup importiert",
     "importedDesc": "Das Backup ist jetzt in der Liste verfügbar.",
     "failed": "Hochladen fehlgeschlagen"
-  },
-  "schedule": {
-    "title": "Automatische Backups",
-    "descEnabled": "Backups laufen einmal täglich zur eingestellten Uhrzeit.",
-    "descDisabled": "Aktiviere die Option, um ein tägliches Backup einzurichten.",
-    "runAt": "Ausführen um",
-    "saved": "Backup-Zeitplan gespeichert",
-    "saveFailed": "Zeitplan konnte nicht gespeichert werden",
-    "save": "Zeitplan speichern"
   },
   "restoreDialog": {
     "title": "Backup wiederherstellen",

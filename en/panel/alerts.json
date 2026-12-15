@@ -2,7 +2,6 @@
   "title": "Alerts",
   "open": "{{count}} open problem",
   "open_other": "{{count}} open problems",
-  "seeHistory": "See history",
   "deliveredTo": "sent to {{count}}",
   "notSent": "not sent",
   "notNotified": "No email went out. Usually the server has no email configured.",

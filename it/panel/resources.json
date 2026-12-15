@@ -1,6 +1,4 @@
 {
-  "title": "Spazio",
-  "gb": "{{value}} GB",
   "empty": "Ancora nessuna misurazione. I server comunicano cosa occupano a ogni heartbeat.",
   "unreachable": "Impossibile leggere il tuo utilizzo.",
   "storage": {
@@ -86,15 +84,6 @@
     "title": "Come è cresciuto",
     "hint": "Quanto occupa ogni ambiente, giorno per giorno. {{count}} giorni di cronologia.",
     "tooEarly": "Non c'è ancora abbastanza cronologia per una tendenza. Torna domani: si conserva un punto al giorno."
-  },
-  "summary": {
-    "perMonth": "/mese",
-    "breakdown": "Vedi il progetto",
-    "breakdown_other": "Vedi tutti i {{count}} progetti",
-    "breakdown_many": "Vedi tutti i {{count}} progetti",
-    "environments": "{{count}} ambiente",
-    "environments_other": "{{count}} ambienti",
-    "environments_many": "{{count}} ambienti"
   },
   "disk": {
     "title": "Disco",

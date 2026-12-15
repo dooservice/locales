@@ -1,6 +1,5 @@
 {
   "cancel": "Annulla",
-  "save": "Salva",
   "retry": "Riprova",
   "create": "Crea",
   "delete": "Elimina",
@@ -8,15 +7,11 @@
   "confirm": "Conferma",
   "loading": "Caricamento…",
   "loadMore": "Carica altre",
-  "comingSoon": "Prossimamente",
   "optional": "facoltativo",
   "settings": "Impostazioni",
   "signOut": "Esci",
   "darkMode": "Tema scuro",
   "lightMode": "Tema chiaro",
-  "actions": {
-    "open": "Apri"
-  },
   "copy": "Copia",
   "copied": "Copiato",
   "aria": {

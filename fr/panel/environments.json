@@ -238,20 +238,6 @@
       "updated": "Mise à jour"
     }
   },
-  "exposure": {
-    "title": "Publier sur Internet",
-    "explanation": "Ce serveur est sur le réseau du client, donc ses environnements ne répondent qu'à l'intérieur. Une fois publié, le même domaine répond aussi depuis l'extérieur, sans rien changer à son réseau.",
-    "on": "Publié",
-    "expose": "Publier sur Internet",
-    "withdraw": "Ne plus publier",
-    "exposed": "Cet environnement répond désormais depuis Internet",
-    "withdrawn": "Cet environnement ne répond à nouveau que sur le réseau du client",
-    "failed": "Impossible de modifier ce réglage",
-    "tlsStaysHere": "Le certificat et sa clé privée ne quittent jamais ce serveur : le trafic est chiffré de bout en bout et rien ne l'ouvre en chemin.",
-    "nothingDialsIn": "Aucun port n'a besoin d'être ouvert sur le routeur du client et rien ne change dans son réseau : c'est le serveur qui se connecte vers l'extérieur.",
-    "unavailable": "La publication n'est pas disponible pour le moment. Réessayez dans quelques minutes ; si le problème persiste, contactez-nous.",
-    "whatIsVisible": "Depuis l'extérieur, seuls le nom demandé, l'heure et l'adresse du visiteur sont visibles ; pas le contenu."
-  },
   "image": {
     "current": "Odoo {{version}} · {{current}} ✓",
     "available": "Odoo {{version}} · {{current}} → {{available}} disponible",

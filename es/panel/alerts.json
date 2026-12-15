@@ -2,7 +2,6 @@
   "title": "Alertas",
   "open": "{{count}} problema abierto",
   "open_other": "{{count}} problemas abiertos",
-  "seeHistory": "Ver historial",
   "deliveredTo": "enviado a {{count}}",
   "notSent": "sin enviar",
   "notNotified": "No salió correo. Suele ser que el email no está configurado en el servidor.",

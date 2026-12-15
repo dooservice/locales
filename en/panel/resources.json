@@ -1,6 +1,4 @@
 {
-  "title": "Storage",
-  "gb": "{{value}} GB",
   "empty": "No measurements yet. Servers report what they store on every heartbeat.",
   "unreachable": "Could not read your usage.",
   "storage": {
@@ -83,13 +81,6 @@
     "title": "How it has grown",
     "hint": "What each environment takes up, day by day. {{count}} days of history.",
     "tooEarly": "Not enough history for a trend yet. Come back tomorrow — one point is kept per day."
-  },
-  "summary": {
-    "perMonth": "/mo",
-    "breakdown": "See the project",
-    "breakdown_other": "See all {{count}} projects",
-    "environments": "{{count}} environment",
-    "environments_other": "{{count}} environments"
   },
   "disk": {
     "title": "Disk",
