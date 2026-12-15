@@ -220,6 +220,7 @@
   "repository_access_refused": "The repository refused the server's key.",
   "repository_not_found": "The repository was not found, or the server cannot see it.",
   "git_failed": "Git could not finish the operation on the server.",
+  "git_config_refused": "The repository's Git settings on the server include keys that are not allowed: {{keys}}. Remove them and try again.",
   "gitd_unavailable": "The server's Git service is not answering. Try again shortly.",
   "image_pull_failed": "The server could not download the image it needs.",
   "server_failure": "The server could not finish this.",

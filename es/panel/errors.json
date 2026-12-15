@@ -220,6 +220,7 @@
   "repository_access_refused": "El repositorio rechazó la clave del servidor.",
   "repository_not_found": "No se encontró el repositorio, o el servidor no puede verlo.",
   "git_failed": "Git no pudo terminar la operación en el servidor.",
+  "git_config_refused": "La configuración de Git del repositorio en el servidor tiene claves que no se permiten: {{keys}}. Quítalas y vuelve a intentarlo.",
   "gitd_unavailable": "El servicio de Git del servidor no responde. Inténtalo de nuevo en breve.",
   "image_pull_failed": "El servidor no pudo descargar la imagen que necesita.",
   "server_failure": "El servidor no pudo completar esto.",
