@@ -222,6 +222,7 @@
   "git_failed": "Git n'a pas pu terminer l'opération sur le serveur.",
   "git_config_refused": "Les réglages Git du dépôt sur le serveur contiennent des clés non autorisées : {{keys}}. Supprimez-les et réessayez.",
   "restart_unsupported": "L'agent de ce serveur ne peut pas encore redémarrer les environnements. Il se met à jour lors de sa prochaine fenêtre.",
+  "vault_files_refused": "La copie externe n'accepte pas les fichiers de cet environnement pour cette génération pour le moment. La prochaine sauvegarde réessaiera.",
   "gitd_unavailable": "Le service Git du serveur ne répond pas. Réessayez sous peu.",
   "image_pull_failed": "Le serveur n'a pas pu télécharger l'image dont il a besoin.",
   "server_failure": "Le serveur n'a pas pu terminer cette opération.",
