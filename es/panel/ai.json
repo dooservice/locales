@@ -79,7 +79,8 @@
     "actions": {
       "restore": "restaurar una copia",
       "rollback": "volver a un despliegue anterior",
-      "rebuild": "reconstruir"
+      "rebuild": "reconstruir",
+      "resize": "pasar producción a {{workers}} workers"
     }
   }
 }

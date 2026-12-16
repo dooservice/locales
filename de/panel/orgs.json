@@ -263,7 +263,8 @@
       "sync_submodules": "{{client}} hat die Submodule aktualisiert",
       "remove_environment": "{{client}} hat eine Umgebung entfernt",
       "workspace_open": "{{client}} hat einen Arbeitsbereich geöffnet",
-      "workspace_publish": "{{client}} hat Änderungen veröffentlicht"
+      "workspace_publish": "{{client}} hat Änderungen veröffentlicht",
+      "log_errors": "{{client}} hat das Protokoll nach Fehlern durchsucht"
     },
     "ai": {
       "records_one": "{{count}} Datensatz",

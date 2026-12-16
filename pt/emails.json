@@ -226,7 +226,8 @@
       "actions": {
         "restore": "restaurar um backup",
         "rollback": "voltar a uma implantação anterior",
-        "rebuild": "reconstruir"
+        "rebuild": "reconstruir",
+        "resize": "passar a produção para {workers} workers"
       }
     },
     "authorize": {

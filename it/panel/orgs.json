@@ -269,7 +269,8 @@
       "sync_submodules": "{{client}} ha aggiornato i sottomoduli",
       "remove_environment": "{{client}} ha eliminato un ambiente",
       "workspace_open": "{{client}} ha aperto uno spazio di lavoro",
-      "workspace_publish": "{{client}} ha pubblicato modifiche"
+      "workspace_publish": "{{client}} ha pubblicato modifiche",
+      "log_errors": "{{client}} ha cercato gli errori nel log"
     },
     "ai": {
       "records_one": "{{count}} record",

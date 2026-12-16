@@ -79,7 +79,8 @@
     "actions": {
       "restore": "restore a backup",
       "rollback": "go back to an earlier deployment",
-      "rebuild": "rebuild"
+      "rebuild": "rebuild",
+      "resize": "give production {{workers}} workers"
     }
   }
 }

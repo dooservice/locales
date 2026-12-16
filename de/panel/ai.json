@@ -79,7 +79,8 @@
     "actions": {
       "restore": "ein Backup wiederherstellen",
       "rollback": "zu einem früheren Deployment zurückkehren",
-      "rebuild": "neu aufbauen"
+      "rebuild": "neu aufbauen",
+      "resize": "der Produktion {{workers}} Worker geben"
     }
   }
 }
