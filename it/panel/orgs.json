@@ -245,13 +245,13 @@
         "removed": "Server rimosso"
       },
       "mcp": {
-        "connected": "Agente di IA collegato",
-        "disconnected": "Agente di IA scollegato",
-        "policy_changed": "Agenti di IA attivati o disattivati",
-        "tool_called": "Usato da un agente IA",
-        "proposed": "Azione in produzione proposta da un agente IA",
-        "proposal_approved": "Richiesta di un agente IA approvata",
-        "proposal_rejected": "Richiesta di un agente IA rifiutata"
+        "connected": "IA collegata",
+        "disconnected": "IA scollegata",
+        "policy_changed": "Collegamento di IA permesso o bloccato",
+        "tool_called": "Usato da un'IA",
+        "proposed": "Azione in produzione proposta da un'IA",
+        "proposal_approved": "Proposta di un'IA approvata",
+        "proposal_rejected": "Proposta di un'IA rifiutata"
       }
     },
     "tools": {

@@ -1,6 +1,6 @@
 {
   "consent": {
-    "title": "{{client}} wants to access Dooservice",
+    "title": "{{client}} wants to connect to Dooservice",
     "as": "As {{email}}",
     "organization": "Organization",
     "projects": "Projects it may see",
@@ -8,13 +8,13 @@
     "selectAll": "Select all",
     "clearAll": "Clear all",
     "noProjects": "You have no project in this organization.",
-    "closed": "This organization does not let agents connect. An admin turns it on in the organization's settings.",
+    "closed": "This organization does not allow connecting AI. An admin turns it on in the organization's settings.",
     "levelTitle": "What it may do",
-    "readTitle": "Read only",
-    "workTitle": "Read and run",
+    "readTitle": "View only",
+    "workTitle": "Works in development",
     "readLine": "Environments, logs, deployments and backups",
     "workLine": "Also clone, deploy and restart. Never production.",
-    "proposeTitle": "Propose on production",
+    "proposeTitle": "Proposes in production",
     "proposeLine": "Also ask to restore, roll back or rebuild production. An admin approves it.",
     "workNone": "Developers and admins only",
     "proposeNone": "Admins only",
@@ -22,25 +22,25 @@
     "cancel": "Cancel",
     "back": "You will go back to {{host}}.",
     "goneTitle": "This request ended",
-    "gone": "Start the connection again from your agent."
+    "gone": "Start the connection again from your AI."
   },
   "connections": {
-    "title": "Connected agents",
-    "none": "No agent is connected.",
+    "title": "Your connections",
+    "none": "You have not connected any AI yet.",
     "reach_one": "{{count}} project",
     "reach_other": "{{count}} projects",
     "used": "used {{when}}",
     "unused": "not used yet",
     "revoke": "Disconnect",
-    "howTitle": "Connect an agent",
-    "howHint": "Add this address as an MCP server in Claude, Cursor, ChatGPT or any MCP client. It asks you here which projects it may see.",
-    "readOnly": "Agents change development and staging; production only when an admin approves.",
+    "howTitle": "Connect your AI",
+    "howHint": "Add this address as an MCP server in Claude, Cursor, ChatGPT or another client. The first time, it asks you here which projects it can see.",
+    "readOnly": "Your AI works in development and staging. Production only changes when an admin approves what it proposes.",
     "levels": {
-      "read": "Read only",
-      "work": "Read and run",
-      "propose": "Propose on production"
+      "read": "View only",
+      "work": "Works in development",
+      "propose": "Proposes in production"
     },
-    "skills": "Teach your agent how to use these tools with the skill",
+    "skills": "So your AI knows how to use these tools, install the skill",
     "odoo": {
       "title": "Odoo as your user",
       "until": "until {{date}}",
@@ -48,10 +48,10 @@
     }
   },
   "org": {
-    "title": "AI agents",
-    "hint": "Agents your members connect through MCP, such as Claude or Cursor.",
-    "allow": "Let agents connect",
-    "allowHint": "Turned off, every connection stops at its next call; turned on again, they come back."
+    "title": "Members' AI",
+    "hint": "The AI your members connect through MCP, such as Claude or Cursor. Each one sees only the projects its person chose.",
+    "allow": "Allow connecting AI",
+    "allowHint": "If you turn it off, every connection pauses at once; turn it back on and they carry on."
   },
   "proposal": {
     "title": "{{client}} asks to {{action}}",

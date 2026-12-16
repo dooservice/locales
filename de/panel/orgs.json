@@ -239,13 +239,13 @@
         "removed": "Server entfernt"
       },
       "mcp": {
-        "connected": "KI-Agent verbunden",
-        "disconnected": "KI-Agent getrennt",
-        "policy_changed": "KI-Agenten ein- oder ausgeschaltet",
-        "tool_called": "Von einem KI-Agenten verwendet",
-        "proposed": "Produktionsaktion von einem KI-Agenten vorgeschlagen",
-        "proposal_approved": "Anfrage eines KI-Agenten genehmigt",
-        "proposal_rejected": "Anfrage eines KI-Agenten abgelehnt"
+        "connected": "KI verbunden",
+        "disconnected": "KI getrennt",
+        "policy_changed": "KI-Verbindungen erlaubt oder gesperrt",
+        "tool_called": "Von einer KI genutzt",
+        "proposed": "Produktionsaktion von einer KI vorgeschlagen",
+        "proposal_approved": "Vorschlag einer KI genehmigt",
+        "proposal_rejected": "Vorschlag einer KI abgelehnt"
       }
     },
     "tools": {

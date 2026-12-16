@@ -1,6 +1,6 @@
 {
   "consent": {
-    "title": "{{client}} möchte auf Dooservice zugreifen",
+    "title": "{{client}} möchte sich mit Dooservice verbinden",
     "as": "Als {{email}}",
     "organization": "Organisation",
     "projects": "Projekte, die es sehen darf",
@@ -8,13 +8,13 @@
     "selectAll": "Alle auswählen",
     "clearAll": "Alle abwählen",
     "noProjects": "Du hast kein Projekt in dieser Organisation.",
-    "closed": "Diese Organisation lässt keine Agenten zu. Ein Admin aktiviert das in den Einstellungen der Organisation.",
+    "closed": "Diese Organisation erlaubt keine KI-Verbindungen. Ein Admin schaltet es in den Einstellungen der Organisation ein.",
     "levelTitle": "Was er tun darf",
-    "readTitle": "Nur lesen",
-    "workTitle": "Lesen und ausführen",
+    "readTitle": "Nur ansehen",
+    "workTitle": "Arbeitet in der Entwicklung",
     "readLine": "Umgebungen, Logs, Deployments und Backups",
     "workLine": "Auch klonen, bereitstellen und neu starten. Nie Produktion.",
-    "proposeTitle": "In Produktion vorschlagen",
+    "proposeTitle": "Schlägt in der Produktion vor",
     "proposeLine": "Auch anfragen, Produktion wiederherzustellen, zurückzusetzen oder neu aufzubauen. Ein Admin genehmigt es.",
     "workNone": "Nur Entwickler und Admins",
     "proposeNone": "Nur Admins",
@@ -22,25 +22,25 @@
     "cancel": "Abbrechen",
     "back": "Du kehrst zu {{host}} zurück.",
     "goneTitle": "Diese Anfrage ist beendet",
-    "gone": "Starte die Verbindung erneut aus deinem Agenten."
+    "gone": "Starte die Verbindung erneut aus deiner KI."
   },
   "connections": {
-    "title": "Verbundene Agenten",
-    "none": "Kein Agent ist verbunden.",
+    "title": "Deine Verbindungen",
+    "none": "Du hast noch keine KI verbunden.",
     "reach_one": "{{count}} Projekt",
     "reach_other": "{{count}} Projekte",
     "used": "genutzt {{when}}",
     "unused": "noch nicht genutzt",
     "revoke": "Trennen",
-    "howTitle": "Einen Agenten verbinden",
-    "howHint": "Füge diese Adresse als MCP-Server in Claude, Cursor, ChatGPT oder einem anderen MCP-Client hinzu. Er fragt dich hier, welche Projekte er sehen darf.",
-    "readOnly": "Agenten ändern Entwicklung und Test, die Produktion nur mit der Zustimmung eines Admins.",
+    "howTitle": "Deine KI verbinden",
+    "howHint": "Füge diese Adresse als MCP-Server in Claude, Cursor, ChatGPT oder einem anderen Client hinzu. Beim ersten Mal fragt sie dich hier, welche Projekte sie sehen darf.",
+    "readOnly": "Deine KI arbeitet in Entwicklung und Test. Die Produktion ändert sich nur, wenn ein Admin ihren Vorschlag genehmigt.",
     "levels": {
-      "read": "Nur lesen",
-      "work": "Lesen und ausführen",
-      "propose": "In Produktion vorschlagen"
+      "read": "Nur ansehen",
+      "work": "Arbeitet in der Entwicklung",
+      "propose": "Schlägt in der Produktion vor"
     },
-    "skills": "Bring deinem Agenten diese Werkzeuge mit dem Skill bei",
+    "skills": "Damit deine KI diese Werkzeuge nutzen kann, installiere den Skill",
     "odoo": {
       "title": "Odoo mit deinem Benutzer",
       "until": "bis {{date}}",
@@ -48,10 +48,10 @@
     }
   },
   "org": {
-    "title": "KI-Agenten",
-    "hint": "Agenten, die deine Mitglieder über MCP verbinden, etwa Claude oder Cursor.",
-    "allow": "Agenten verbinden lassen",
-    "allowHint": "Ausgeschaltet stoppt jede Verbindung beim nächsten Aufruf; wieder eingeschaltet kommen sie zurück."
+    "title": "KI der Mitglieder",
+    "hint": "Die KI, die deine Mitglieder per MCP verbinden, etwa Claude oder Cursor. Jede sieht nur die Projekte, die ihre Person gewählt hat.",
+    "allow": "KI-Verbindungen erlauben",
+    "allowHint": "Schaltest du es aus, pausieren alle Verbindungen sofort; schaltest du es wieder ein, laufen sie weiter."
   },
   "proposal": {
     "title": "{{client}} möchte {{action}}",

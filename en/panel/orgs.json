@@ -239,13 +239,13 @@
         "removed": "Server removed"
       },
       "mcp": {
-        "connected": "AI agent connected",
-        "disconnected": "AI agent disconnected",
-        "policy_changed": "AI agents turned on or off",
-        "tool_called": "Used by an AI agent",
-        "proposed": "Production action proposed by an AI agent",
-        "proposal_approved": "AI agent's proposal approved",
-        "proposal_rejected": "AI agent's proposal rejected"
+        "connected": "AI connected",
+        "disconnected": "AI disconnected",
+        "policy_changed": "AI connections allowed or blocked",
+        "tool_called": "Used by an AI",
+        "proposed": "Production action proposed by an AI",
+        "proposal_approved": "AI proposal approved",
+        "proposal_rejected": "AI proposal rejected"
       }
     },
     "tools": {

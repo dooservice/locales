@@ -239,13 +239,13 @@
         "removed": "Servidor removido"
       },
       "mcp": {
-        "connected": "Agente de IA conectado",
-        "disconnected": "Agente de IA desconectado",
-        "policy_changed": "Agentes de IA ativados ou desativados",
-        "tool_called": "Usado por um agente de IA",
-        "proposed": "Ação em produção proposta por um agente de IA",
-        "proposal_approved": "Pedido de um agente de IA aprovado",
-        "proposal_rejected": "Pedido de um agente de IA rejeitado"
+        "connected": "IA conectada",
+        "disconnected": "IA desconectada",
+        "policy_changed": "Conexão de IA permitida ou bloqueada",
+        "tool_called": "Usado por uma IA",
+        "proposed": "Ação em produção proposta por uma IA",
+        "proposal_approved": "Proposta de uma IA aprovada",
+        "proposal_rejected": "Proposta de uma IA rejeitada"
       }
     },
     "tools": {

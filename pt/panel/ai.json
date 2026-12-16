@@ -1,6 +1,6 @@
 {
   "consent": {
-    "title": "{{client}} quer acessar o Dooservice",
+    "title": "{{client}} quer se conectar ao Dooservice",
     "as": "Como {{email}}",
     "organization": "Organização",
     "projects": "Projetos que poderá ver",
@@ -8,13 +8,13 @@
     "selectAll": "Selecionar todos",
     "clearAll": "Limpar todos",
     "noProjects": "Você não tem nenhum projeto nesta organização.",
-    "closed": "Esta organização não permite conectar agentes. Um administrador ativa isso nas configurações da organização.",
+    "closed": "Esta organização não permite conectar IA. Um admin ativa isso nas configurações da organização.",
     "levelTitle": "O que poderá fazer",
-    "readTitle": "Somente leitura",
-    "workTitle": "Leitura e execução",
+    "readTitle": "Só ver",
+    "workTitle": "Trabalha em desenvolvimento",
     "readLine": "Ambientes, logs, implantações e backups",
     "workLine": "Também clonar, implantar e reiniciar. Nunca produção.",
-    "proposeTitle": "Propor em produção",
+    "proposeTitle": "Propõe em produção",
     "proposeLine": "Também pedir para restaurar, voltar ou reconstruir a produção. Um admin aprova.",
     "workNone": "Só desenvolvedores e admins",
     "proposeNone": "Só admins",
@@ -22,25 +22,25 @@
     "cancel": "Cancelar",
     "back": "Você voltará para {{host}}.",
     "goneTitle": "Esta solicitação terminou",
-    "gone": "Inicie a conexão de novo a partir do seu agente."
+    "gone": "Inicie a conexão de novo pela sua IA."
   },
   "connections": {
-    "title": "Agentes conectados",
-    "none": "Nenhum agente está conectado.",
+    "title": "Suas conexões",
+    "none": "Você ainda não conectou nenhuma IA.",
     "reach_one": "{{count}} projeto",
     "reach_other": "{{count}} projetos",
-    "used": "usado {{when}}",
+    "used": "usada {{when}}",
     "unused": "ainda não usado",
     "revoke": "Desconectar",
-    "howTitle": "Conectar um agente",
-    "howHint": "Adicione este endereço como servidor MCP no Claude, Cursor, ChatGPT ou qualquer cliente MCP. Ele perguntará aqui quais projetos pode ver.",
-    "readOnly": "Os agentes alteram desenvolvimento e testes; a produção só com a aprovação de um admin.",
+    "howTitle": "Conectar sua IA",
+    "howHint": "Adicione este endereço como servidor MCP no Claude, Cursor, ChatGPT ou outro cliente. Na primeira vez, ele pergunta aqui quais projetos pode ver.",
+    "readOnly": "Sua IA trabalha em desenvolvimento e testes. A produção só muda se um admin aprovar o que ela propõe.",
     "levels": {
-      "read": "Somente leitura",
-      "work": "Leitura e execução",
-      "propose": "Propor em produção"
+      "read": "Só ver",
+      "work": "Trabalha em desenvolvimento",
+      "propose": "Propõe em produção"
     },
-    "skills": "Ensine seu agente a usar estas ferramentas com a skill",
+    "skills": "Para que sua IA saiba usar estas ferramentas, instale a skill",
     "odoo": {
       "title": "Odoo com o seu usuário",
       "until": "até {{date}}",
@@ -48,10 +48,10 @@
     }
   },
   "org": {
-    "title": "Agentes de IA",
-    "hint": "Agentes que seus membros conectam por MCP, como Claude ou Cursor.",
-    "allow": "Permitir conectar agentes",
-    "allowHint": "Desativado, cada conexão para na próxima chamada; ativado de novo, elas voltam."
+    "title": "IA dos membros",
+    "hint": "As IA que seus membros conectam por MCP, como Claude ou Cursor. Cada uma só vê os projetos que sua pessoa escolheu.",
+    "allow": "Permitir conectar IA",
+    "allowHint": "Se você desativar, todas as conexões pausam na hora; ao ativar de novo, continuam."
   },
   "proposal": {
     "title": "{{client}} pede para {{action}}",
