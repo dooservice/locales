@@ -35,17 +35,20 @@
     "count": "{{count}} worker",
     "count_other": "{{count}} workers",
     "upTo": "até {{value}}",
-    "cannotDecrease": "Só pode aumentar: reduzir cortaria as sessões que esses workers estão atendendo",
     "noRoom": "Não há espaço neste servidor",
     "willRestart": "Aplicar isto reinicia o Odoo. Nada se perde, mas o site fica fora do ar por alguns segundos.",
-    "apply": "Aplicar",
     "cancel": "Cancelar",
     "tier": {
       "1": "Desenvolvimento",
       "2": "Produção leve",
       "4": "Produção padrão",
       "8": "Tráfego alto"
-    }
+    },
+    "now": "Aplicar agora",
+    "maintenance": "Na janela de manutenção",
+    "shrinkInMaintenance": "Reduzir workers é feito na janela de manutenção, quando ninguém está trabalhando.",
+    "pending": "Passa a {{count}} workers na próxima janela de manutenção.",
+    "undo": "Anular"
   },
   "capacity": {
     "memory": "Memória",
@@ -108,5 +111,12 @@
     "memory": "Memória de pico",
     "cpu": "CPU média",
     "empty": "Ainda não há medições deste ambiente. Chegam a cada minuto."
+  },
+  "advice": {
+    "choose": "Escolher {{count}}",
+    "noRoom": "Agora não cabe neste servidor.",
+    "slow_and_busy": "Recomendamos {{suggested}} workers: esteve lenta e ocupada em {{days}} dias das últimas duas semanas.",
+    "memory": "Recomendamos {{suggested}} workers: a memória chegou a {{percent}} % do teto.",
+    "idle": "{{suggested}} workers bastam: a hora mais ocupada usou {{cpu}} % de CPU."
   }
 }

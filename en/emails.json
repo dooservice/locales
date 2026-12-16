@@ -253,7 +253,8 @@
       "database": "Database",
       "files": "Files",
       "restarts": "Restarts",
-      "alerts": "Alerts"
+      "alerts": "Alerts",
+      "workers": "Workers"
     },
     "quiet": "No measurements this week",
     "of": "{value} of {limit}",
@@ -262,6 +263,11 @@
     "server_alerts": "Server alerts this week: {count}",
     "open": "Open the panel",
     "once": "It arrives every Monday with the week before.",
-    "marks": ",."
+    "marks": ",.",
+    "advice": {
+      "slow_and_busy": "{current} → {suggested}: slow and busy on {days} days",
+      "memory": "{current} → {suggested}: memory at {percent}%",
+      "idle": "{current} → {suggested}: its busiest hour used {cpu}% CPU"
+    }
   }
 }

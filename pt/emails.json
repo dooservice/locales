@@ -253,7 +253,8 @@
       "database": "Banco de dados",
       "files": "Arquivos",
       "restarts": "Reinícios",
-      "alerts": "Avisos"
+      "alerts": "Avisos",
+      "workers": "Workers"
     },
     "quiet": "Sem medições nesta semana",
     "of": "{value} de {limit}",
@@ -262,6 +263,11 @@
     "server_alerts": "Avisos de servidores nesta semana: {count}",
     "open": "Abrir o painel",
     "once": "Chega toda segunda-feira com a semana anterior.",
-    "marks": ".,"
+    "marks": ".,",
+    "advice": {
+      "slow_and_busy": "{current} → {suggested}: lenta e ocupada em {days} dias",
+      "memory": "{current} → {suggested}: memória a {percent} %",
+      "idle": "{current} → {suggested}: a hora mais ocupada usou {cpu} % de CPU"
+    }
   }
 }
