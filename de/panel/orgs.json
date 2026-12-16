@@ -247,6 +247,30 @@
         "proposal_approved": "Anfrage eines KI-Agenten genehmigt",
         "proposal_rejected": "Anfrage eines KI-Agenten abgelehnt"
       }
+    },
+    "tools": {
+      "odoo_search_read": "{{client}} hat Odoo-Datensätze gelesen",
+      "odoo_call": "{{client}} hat eine Odoo-Methode ausgeführt",
+      "read_logs": "{{client}} hat die Serverprotokolle gelesen",
+      "explain_failure": "{{client}} hat einen Fehler untersucht",
+      "create_backup": "{{client}} hat eine Sicherung erstellt",
+      "clone_environment": "{{client}} hat eine Umgebung geklont",
+      "deploy_branch": "{{client}} hat einen Branch bereitgestellt",
+      "rebuild_environment": "{{client}} hat eine Umgebung neu gebaut",
+      "start_environment": "{{client}} hat eine Umgebung gestartet",
+      "stop_environment": "{{client}} hat eine Umgebung gestoppt",
+      "restart_environment": "{{client}} hat eine Umgebung neu gestartet",
+      "sync_submodules": "{{client}} hat die Submodule aktualisiert",
+      "remove_environment": "{{client}} hat eine Umgebung entfernt",
+      "workspace_open": "{{client}} hat einen Arbeitsbereich geöffnet",
+      "workspace_publish": "{{client}} hat Änderungen veröffentlicht"
+    },
+    "ai": {
+      "records_one": "{{count}} Datensatz",
+      "records_other": "{{count}} Datensätze",
+      "as": "als {{user}}",
+      "refused": "von Odoo abgelehnt",
+      "branch": "Branch {{branch}}"
     }
   },
   "invitations": {

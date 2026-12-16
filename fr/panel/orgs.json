@@ -247,6 +247,30 @@
         "proposal_approved": "Demande d'un agent IA approuvée",
         "proposal_rejected": "Demande d'un agent IA refusée"
       }
+    },
+    "tools": {
+      "odoo_search_read": "{{client}} a lu des enregistrements Odoo",
+      "odoo_call": "{{client}} a exécuté une méthode Odoo",
+      "read_logs": "{{client}} a lu les journaux du serveur",
+      "explain_failure": "{{client}} a examiné un échec",
+      "create_backup": "{{client}} a créé une sauvegarde",
+      "clone_environment": "{{client}} a cloné un environnement",
+      "deploy_branch": "{{client}} a déployé une branche",
+      "rebuild_environment": "{{client}} a reconstruit un environnement",
+      "start_environment": "{{client}} a démarré un environnement",
+      "stop_environment": "{{client}} a arrêté un environnement",
+      "restart_environment": "{{client}} a redémarré un environnement",
+      "sync_submodules": "{{client}} a mis à jour les sous-modules",
+      "remove_environment": "{{client}} a supprimé un environnement",
+      "workspace_open": "{{client}} a ouvert un espace de travail",
+      "workspace_publish": "{{client}} a publié des modifications"
+    },
+    "ai": {
+      "records_one": "{{count}} enregistrement",
+      "records_other": "{{count}} enregistrements",
+      "as": "en tant que {{user}}",
+      "refused": "refusé par Odoo",
+      "branch": "branche {{branch}}"
     }
   },
   "invitations": {
