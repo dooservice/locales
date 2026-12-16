@@ -91,5 +91,22 @@
     "filestore": "Fichiers",
     "backups": "Sauvegardes",
     "system": "Système et images Docker"
+  },
+  "load": {
+    "title": "Charge",
+    "hint": "Ce que chaque environnement sert et consomme.",
+    "environment": "Environnement",
+    "periods": {
+      "day": "24 h",
+      "week": "7 jours",
+      "month": "30 jours",
+      "year": "1 an"
+    },
+    "requests": "Requêtes",
+    "errors": "Erreurs serveur",
+    "slowest": "Lenteur (p95 le plus haut)",
+    "memory": "Mémoire de pointe",
+    "cpu": "CPU moyen",
+    "empty": "Pas encore de mesures pour cet environnement. Elles arrivent chaque minute."
   }
 }

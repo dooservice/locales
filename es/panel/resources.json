@@ -91,5 +91,22 @@
     "filestore": "Archivos",
     "backups": "Copias",
     "system": "Sistema e imágenes Docker"
+  },
+  "load": {
+    "title": "Carga",
+    "hint": "Lo que atiende y consume cada entorno.",
+    "environment": "Entorno",
+    "periods": {
+      "day": "24 h",
+      "week": "7 días",
+      "month": "30 días",
+      "year": "1 año"
+    },
+    "requests": "Peticiones",
+    "errors": "Errores del servidor",
+    "slowest": "Lentitud (p95 más alto)",
+    "memory": "Memoria pico",
+    "cpu": "CPU media",
+    "empty": "Aún no hay medidas de este entorno. Llegan cada minuto."
   }
 }

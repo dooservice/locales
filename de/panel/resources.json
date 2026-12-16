@@ -91,5 +91,22 @@
     "filestore": "Dateien",
     "backups": "Backups",
     "system": "System und Docker-Images"
+  },
+  "load": {
+    "title": "Last",
+    "hint": "Was jede Umgebung bedient und verbraucht.",
+    "environment": "Umgebung",
+    "periods": {
+      "day": "24 h",
+      "week": "7 Tage",
+      "month": "30 Tage",
+      "year": "1 Jahr"
+    },
+    "requests": "Anfragen",
+    "errors": "Serverfehler",
+    "slowest": "Langsamkeit (höchstes p95)",
+    "memory": "Spitzenspeicher",
+    "cpu": "Mittlere CPU",
+    "empty": "Noch keine Messungen für diese Umgebung. Sie kommen jede Minute."
   }
 }

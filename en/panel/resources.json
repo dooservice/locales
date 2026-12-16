@@ -91,5 +91,22 @@
     "filestore": "Files",
     "backups": "Backups",
     "system": "System and Docker images"
+  },
+  "load": {
+    "title": "Load",
+    "hint": "What each environment serves and uses.",
+    "environment": "Environment",
+    "periods": {
+      "day": "24 h",
+      "week": "7 days",
+      "month": "30 days",
+      "year": "1 year"
+    },
+    "requests": "Requests",
+    "errors": "Server errors",
+    "slowest": "Slowness (highest p95)",
+    "memory": "Peak memory",
+    "cpu": "Mean CPU",
+    "empty": "No measurements for this environment yet. They arrive every minute."
   }
 }
