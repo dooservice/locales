@@ -251,8 +251,7 @@
   "mcp_proposal_closed": "This proposal was already decided or has expired.",
   "odoo_query_failed": "Odoo refused the operation: {{reason}}",
   "odoo_answer_too_large": "Odoo's answer is too large. Ask for fewer records or fields.",
-  "production_read_only": "Production is only read here. Change it from the panel.",
-  "mcp_odoo_unavailable": "This server's agent cannot reach Odoo for AI agents yet. It can once it updates.",
+  "mcp_odoo_unavailable": "This server's agent cannot read Odoo as its users yet. It can once it updates.",
   "mcp_production_data_closed": "This organization does not let AI read production. An owner turns it on in its settings.",
   "workspace_not_found": "This workspace is no longer on the server. Open it again.",
   "workspace_path_refused": "{{path}} cannot be used: {{reason}}.",
@@ -260,5 +259,10 @@
   "workspace_nothing_to_publish": "Nothing changed in the workspace since it was opened.",
   "mcp_workspaces_unavailable": "This server's agent cannot open code workspaces for AI agents yet. It can once it updates.",
   "mcp_workspace_not_found": "This workspace does not exist, is closed, or was opened by another connection.",
-  "deploy_rolled_back": "Production did not answer on commit {{commit}} and went back by itself to {{previous}}, which worked. Check the logs before deploying again."
+  "deploy_rolled_back": "Production did not answer on commit {{commit}} and went back by itself to {{previous}}, which worked. Check the logs before deploying again.",
+  "mcp_odoo_authorization_needed": "Your AI reads Odoo as your own user. Open the link, sign in to Odoo and authorize it.",
+  "mcp_odoo_refused": "Odoo did not allow it for your user.",
+  "mcp_odoo_address_missing": "This environment has no published address, so its Odoo cannot be authorized.",
+  "mcp_odoo_authorization_not_found": "That Odoo authorization no longer exists.",
+  "odoo_module_missing": "This environment's Odoo does not have the Dooservice module yet. It will once its image is renewed."
 }

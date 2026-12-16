@@ -251,8 +251,7 @@
   "mcp_proposal_closed": "Este pedido já foi decidido ou expirou.",
   "odoo_query_failed": "O Odoo recusou a operação: {{reason}}",
   "odoo_answer_too_large": "A resposta do Odoo é grande demais. Peça menos registros ou campos.",
-  "production_read_only": "Aqui a produção só é lida. Altere-a pelo painel.",
-  "mcp_odoo_unavailable": "O agente deste servidor ainda não consegue consultar o Odoo para agentes de IA. Conseguirá quando for atualizado.",
+  "mcp_odoo_unavailable": "O agente deste servidor ainda não consegue ler o Odoo como os seus usuários. Conseguirá quando for atualizado.",
   "mcp_production_data_closed": "Esta organização não deixa a IA ler a produção. Um proprietário ativa isso nas configurações.",
   "workspace_not_found": "Este espaço de trabalho já não está no servidor. Abra-o de novo.",
   "workspace_path_refused": "Não é possível usar {{path}}: {{reason}}.",
@@ -260,5 +259,10 @@
   "workspace_nothing_to_publish": "Nada mudou no espaço de trabalho desde que foi aberto.",
   "mcp_workspaces_unavailable": "O agente deste servidor ainda não consegue abrir espaços de código para agentes de IA. Conseguirá quando for atualizado.",
   "mcp_workspace_not_found": "Este espaço de trabalho não existe, está fechado ou foi aberto por outra conexão.",
-  "deploy_rolled_back": "A produção não respondeu com o commit {{commit}} e voltou sozinha para {{previous}}, que funcionava. Verifique os logs antes de implantar de novo."
+  "deploy_rolled_back": "A produção não respondeu com o commit {{commit}} e voltou sozinha para {{previous}}, que funcionava. Verifique os logs antes de implantar de novo.",
+  "mcp_odoo_authorization_needed": "Sua IA lê o Odoo com o seu próprio usuário. Abra o link, entre no Odoo e autorize.",
+  "mcp_odoo_refused": "O Odoo não permitiu isso com o seu usuário.",
+  "mcp_odoo_address_missing": "Este ambiente não tem endereço publicado, então não é possível autorizar no Odoo dele.",
+  "mcp_odoo_authorization_not_found": "Essa autorização do Odoo não existe mais.",
+  "odoo_module_missing": "O Odoo deste ambiente ainda não tem o módulo da Dooservice. Terá quando a imagem for renovada."
 }

@@ -251,8 +251,7 @@
   "mcp_proposal_closed": "Esta petición ya se decidió o caducó.",
   "odoo_query_failed": "Odoo rechazó la operación: {{reason}}",
   "odoo_answer_too_large": "La respuesta de Odoo es demasiado grande. Pide menos registros o campos.",
-  "production_read_only": "Aquí producción solo se lee. Cámbiala desde el panel.",
-  "mcp_odoo_unavailable": "El agente de este servidor aún no puede consultar Odoo para los agentes de IA. Podrá cuando se actualice.",
+  "mcp_odoo_unavailable": "El agente de este servidor aún no puede leer Odoo como sus usuarios. Podrá cuando se actualice.",
   "mcp_production_data_closed": "Esta organización no deja que la IA lea producción. Un propietario lo activa en sus ajustes.",
   "workspace_not_found": "Este espacio de trabajo ya no está en el servidor. Ábrelo de nuevo.",
   "workspace_path_refused": "No se puede usar {{path}}: {{reason}}.",
@@ -260,5 +259,10 @@
   "workspace_nothing_to_publish": "Nada cambió en el espacio de trabajo desde que se abrió.",
   "mcp_workspaces_unavailable": "El agente de este servidor aún no puede abrir espacios de código para los agentes de IA. Podrá cuando se actualice.",
   "mcp_workspace_not_found": "Este espacio de trabajo no existe, está cerrado o lo abrió otra conexión.",
-  "deploy_rolled_back": "Producción no respondió con el commit {{commit}} y volvió sola a {{previous}}, que sí funcionaba. Revisa los registros antes de desplegar de nuevo."
+  "deploy_rolled_back": "Producción no respondió con el commit {{commit}} y volvió sola a {{previous}}, que sí funcionaba. Revisa los registros antes de desplegar de nuevo.",
+  "mcp_odoo_authorization_needed": "Tu IA lee Odoo con tu propio usuario. Abre el enlace, entra en Odoo y autorízalo.",
+  "mcp_odoo_refused": "Odoo no lo permitió con tu usuario.",
+  "mcp_odoo_address_missing": "Este entorno no tiene dirección publicada, así que no se puede autorizar en su Odoo.",
+  "mcp_odoo_authorization_not_found": "Esa autorización de Odoo ya no existe.",
+  "odoo_module_missing": "El Odoo de este entorno aún no tiene el módulo de Dooservice. Lo tendrá cuando se renueve su imagen."
 }

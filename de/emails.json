@@ -203,6 +203,14 @@
         "rollback": "zu einem früheren Deployment zurückkehren",
         "rebuild": "neu aufbauen"
       }
+    },
+    "authorize": {
+      "title": "{client} erlauben",
+      "body": "{client} kann {database} 30 Tage lang als {user} lesen und nutzen, mit deinen eigenen Rechten. Du kannst es jederzeit im Dooservice-Panel zurücknehmen.",
+      "allow": "Erlauben",
+      "cancel": "Abbrechen",
+      "done": "Fertig. Geh zurück zu deiner KI und bitte sie, es noch einmal zu versuchen.",
+      "refused": "Dieser Link gilt nicht mehr. Bitte deine KI um einen neuen."
     }
   }
 }

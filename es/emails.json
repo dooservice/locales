@@ -203,6 +203,14 @@
         "rollback": "volver a un despliegue anterior",
         "rebuild": "reconstruir"
       }
+    },
+    "authorize": {
+      "title": "Autorizar a {client}",
+      "body": "{client} podrá leer y usar {database} como {user}, con tus mismos permisos, durante 30 días. Puedes quitarlo cuando quieras desde el panel de Dooservice.",
+      "allow": "Autorizar",
+      "cancel": "Cancelar",
+      "done": "Listo. Vuelve a tu IA y pídele que lo intente de nuevo.",
+      "refused": "Este enlace ya no vale. Pide a tu IA uno nuevo."
     }
   }
 }

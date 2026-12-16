@@ -251,8 +251,7 @@
   "mcp_proposal_closed": "Questa richiesta è già stata decisa o è scaduta.",
   "odoo_query_failed": "Odoo ha rifiutato l'operazione: {{reason}}",
   "odoo_answer_too_large": "La risposta di Odoo è troppo grande. Chiedi meno record o campi.",
-  "production_read_only": "Qui la produzione viene solo letta. Modificala dal pannello.",
-  "mcp_odoo_unavailable": "L'agente di questo server non può ancora interrogare Odoo per gli agenti IA. Potrà farlo una volta aggiornato.",
+  "mcp_odoo_unavailable": "L'agente di questo server non può ancora leggere Odoo come i suoi utenti. Potrà farlo dopo l'aggiornamento.",
   "mcp_production_data_closed": "Questa organizzazione non lascia che l'IA legga la produzione. Un proprietario lo attiva nelle impostazioni.",
   "workspace_not_found": "Questo spazio di lavoro non è più sul server. Aprilo di nuovo.",
   "workspace_path_refused": "Non si può usare {{path}}: {{reason}}.",
@@ -260,5 +259,10 @@
   "workspace_nothing_to_publish": "Nulla è cambiato nello spazio di lavoro da quando è stato aperto.",
   "mcp_workspaces_unavailable": "L'agente di questo server non può ancora aprire spazi di codice per gli agenti IA. Potrà farlo una volta aggiornato.",
   "mcp_workspace_not_found": "Questo spazio di lavoro non esiste, è chiuso o è stato aperto da un'altra connessione.",
-  "deploy_rolled_back": "La produzione non ha risposto con il commit {{commit}} ed è tornata da sola a {{previous}}, che funzionava. Controlla i log prima di distribuire di nuovo."
+  "deploy_rolled_back": "La produzione non ha risposto con il commit {{commit}} ed è tornata da sola a {{previous}}, che funzionava. Controlla i log prima di distribuire di nuovo.",
+  "mcp_odoo_authorization_needed": "La tua IA legge Odoo con il tuo utente. Apri il link, accedi a Odoo e autorizzala.",
+  "mcp_odoo_refused": "Odoo non lo ha permesso con il tuo utente.",
+  "mcp_odoo_address_missing": "Questo ambiente non ha un indirizzo pubblicato, quindi non si può autorizzare nel suo Odoo.",
+  "mcp_odoo_authorization_not_found": "Questa autorizzazione Odoo non esiste più.",
+  "odoo_module_missing": "L'Odoo di questo ambiente non ha ancora il modulo Dooservice. Lo avrà quando la sua immagine sarà rinnovata."
 }
