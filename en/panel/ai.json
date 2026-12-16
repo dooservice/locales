@@ -40,7 +40,12 @@
       "work": "Read and run",
       "propose": "Propose on production"
     },
-    "skills": "Teach your agent how to use these tools with the skill"
+    "skills": "Teach your agent how to use these tools with the skill",
+    "odoo": {
+      "title": "Odoo as your user",
+      "until": "until {{date}}",
+      "remove": "Remove"
+    }
   },
   "org": {
     "title": "AI agents",

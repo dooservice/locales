@@ -40,7 +40,12 @@
       "work": "Lettura ed esecuzione",
       "propose": "Proporre in produzione"
     },
-    "skills": "Insegna al tuo agente a usare questi strumenti con la skill"
+    "skills": "Insegna al tuo agente a usare questi strumenti con la skill",
+    "odoo": {
+      "title": "Odoo con il tuo utente",
+      "until": "fino al {{date}}",
+      "remove": "Rimuovi"
+    }
   },
   "org": {
     "title": "Agenti di IA",

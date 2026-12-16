@@ -40,7 +40,12 @@
       "work": "Lesen und ausführen",
       "propose": "In Produktion vorschlagen"
     },
-    "skills": "Bring deinem Agenten diese Werkzeuge mit dem Skill bei"
+    "skills": "Bring deinem Agenten diese Werkzeuge mit dem Skill bei",
+    "odoo": {
+      "title": "Odoo mit deinem Benutzer",
+      "until": "bis {{date}}",
+      "remove": "Entfernen"
+    }
   },
   "org": {
     "title": "KI-Agenten",
