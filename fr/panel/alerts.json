@@ -25,7 +25,11 @@
     "agent_version_unknown": "agent sans version",
     "environment_unstable": "production qui redémarre",
     "infrastructure_down": "service du serveur en panne",
-    "server_busy": "serveur sans marge"
+    "server_busy": "serveur sans marge",
+    "environment_errors": "production en erreur",
+    "environment_slow": "production lente",
+    "memory_at_limit": "mémoire à la limite",
+    "disk_filling": "disque qui se remplit"
   },
   "recovered": "résolu : {{what}}",
   "details": {
@@ -42,7 +46,11 @@
     "restore_test_failed": "{{reason}}",
     "environment_unstable": "Redémarrages dans la dernière heure : {{restarts}}",
     "infrastructure_down": "En panne : {{components}}",
-    "server_busy": "{{reason}} à {{percent}} % pendant 15 min"
+    "server_busy": "{{reason}} à {{percent}} % pendant 15 min",
+    "environment_errors": "{{errors}} erreurs sur {{requests}} requêtes la dernière heure",
+    "environment_slow": "p95 de {{seconds}} s la dernière heure",
+    "memory_at_limit": "{{percent}} % de sa mémoire utilisée",
+    "disk_filling": "Plein dans environ {{days}} jours · +{{per_day_gb}} Go par jour"
   },
   "states": {
     "stopped": "arrêté",
@@ -138,7 +146,15 @@
     "infrastructure_down_one": "{{count}} serveur avec un service en panne",
     "infrastructure_down_other": "{{count}} serveurs avec un service en panne",
     "server_busy_one": "{{count}} serveur sans marge",
-    "server_busy_other": "{{count}} serveurs sans marge"
+    "server_busy_other": "{{count}} serveurs sans marge",
+    "environment_errors_one": "{{count}} production en erreur",
+    "environment_errors_other": "{{count}} productions en erreur",
+    "environment_slow_one": "{{count}} production lente",
+    "environment_slow_other": "{{count}} productions lentes",
+    "memory_at_limit_one": "{{count}} environnement à sa limite de mémoire",
+    "memory_at_limit_other": "{{count}} environnements à leur limite de mémoire",
+    "disk_filling_one": "{{count}} disque qui se remplit",
+    "disk_filling_other": "{{count}} disques qui se remplissent"
   },
   "onServers_one": "sur {{count}} serveur",
   "onServers_other": "sur {{count}} serveurs",

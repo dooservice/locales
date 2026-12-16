@@ -25,7 +25,11 @@
     "agent_version_unknown": "agent without a version",
     "environment_unstable": "production restarting",
     "infrastructure_down": "server service down",
-    "server_busy": "server out of room"
+    "server_busy": "server out of room",
+    "environment_errors": "production with errors",
+    "environment_slow": "slow production",
+    "memory_at_limit": "memory at its limit",
+    "disk_filling": "disk filling up"
   },
   "recovered": "resolved: {{what}}",
   "details": {
@@ -42,7 +46,11 @@
     "restore_test_failed": "{{reason}}",
     "environment_unstable": "Restarts in the last hour: {{restarts}}",
     "infrastructure_down": "Down: {{components}}",
-    "server_busy": "{{reason}} at {{percent}} % for 15 min"
+    "server_busy": "{{reason}} at {{percent}} % for 15 min",
+    "environment_errors": "{{errors}} errors in {{requests}} requests over the last hour",
+    "environment_slow": "p95 of {{seconds}} s over the last hour",
+    "memory_at_limit": "{{percent}}% of its memory in use",
+    "disk_filling": "Full in about {{days}} days · growing {{per_day_gb}} GB a day"
   },
   "states": {
     "stopped": "stopped",
@@ -138,7 +146,15 @@
     "infrastructure_down_one": "{{count}} server with a service down",
     "infrastructure_down_other": "{{count}} servers with a service down",
     "server_busy_one": "{{count}} server out of room",
-    "server_busy_other": "{{count}} servers out of room"
+    "server_busy_other": "{{count}} servers out of room",
+    "environment_errors_one": "{{count}} production with errors",
+    "environment_errors_other": "{{count}} productions with errors",
+    "environment_slow_one": "{{count}} slow production",
+    "environment_slow_other": "{{count}} slow productions",
+    "memory_at_limit_one": "{{count}} environment at its memory limit",
+    "memory_at_limit_other": "{{count}} environments at their memory limit",
+    "disk_filling_one": "{{count}} disk filling up",
+    "disk_filling_other": "{{count}} disks filling up"
   },
   "onServers_one": "on {{count}} server",
   "onServers_other": "on {{count}} servers",

@@ -9,7 +9,8 @@
     "backup": "BACKUP",
     "update": "UPDATE",
     "account": "KONTO",
-    "test": "TEST"
+    "test": "TEST",
+    "report": "BERICHT"
   },
   "months": "Jan,Feb,Mär,Apr,Mai,Jun,Jul,Aug,Sep,Okt,Nov,Dez",
   "verification": {
@@ -124,6 +125,26 @@
         "headline": "Dem Server gehen die Ressourcen aus",
         "resolved": "Der Server hat wieder Spielraum",
         "advice": "Alle Instanzen des Servers werden langsamer: verteile die Last oder vergrößere den Server."
+      },
+      "environment_errors": {
+        "headline": "Die Produktion antwortet mit Fehlern",
+        "resolved": "Die Produktion liefert keine Fehler mehr",
+        "advice": "Öffne die Protokolle der Umgebung: ein Modul oder eine Abfrage schlägt für deine Nutzer fehl."
+      },
+      "environment_slow": {
+        "headline": "Die Produktion ist langsam",
+        "resolved": "Die Produktion ist wieder schnell",
+        "advice": "Die langsamsten Anfragen dauern zu lange: sieh dir die langsamen Abfragen der Umgebung an oder gib ihr mehr Worker."
+      },
+      "memory_at_limit": {
+        "headline": "Die Produktion ist am Speicherlimit",
+        "resolved": "Die Produktion hat wieder Speicher frei",
+        "advice": "An der Grenze startet Odoo neu und unterbricht alle, die arbeiten: gib ihr mehr Worker oder prüfe, was verbraucht."
+      },
+      "disk_filling": {
+        "headline": "Die Festplatte ist bald voll",
+        "resolved": "Die Festplatte füllt sich nicht mehr so schnell",
+        "advice": "Im Tempo der letzten Woche ist sie in weniger als einem Monat voll: lösche Überflüssiges oder vergrößere die Festplatte."
       }
     },
     "details": {
@@ -140,7 +161,11 @@
       "restore_test_failed": "{reason}",
       "environment_unstable": "Neustarts in der letzten Stunde: {restarts}",
       "infrastructure_down": "Ausgefallen: {components}",
-      "server_busy": "{reason} bei {percent} % seit 15 Min."
+      "server_busy": "{reason} bei {percent} % seit 15 Min.",
+      "environment_errors": "{errors} Fehler bei {requests} Anfragen in der letzten Stunde",
+      "environment_slow": "p95 von {seconds} s in der letzten Stunde",
+      "memory_at_limit": "{percent} % ihres Speichers belegt",
+      "disk_filling": "Voll in etwa {days} Tagen · wächst {per_day_gb} GB pro Tag"
     },
     "states": {
       "stopped": "gestoppt",
@@ -212,5 +237,31 @@
       "done": "Fertig. Geh zurück zu deiner KI und bitte sie, es noch einmal zu versuchen.",
       "refused": "Dieser Link gilt nicht mehr. Bitte deine KI um einen neuen."
     }
+  },
+  "weekly": {
+    "label": "Wochenbericht",
+    "headline": "So lief deine Woche",
+    "subject": "Deine Woche vom {first} bis {last}",
+    "period": "Produktion vom {first} bis {last}",
+    "rows": {
+      "load": "Last",
+      "requests": "Anfragen",
+      "errors": "Serverfehler",
+      "slowest": "Langsamkeit (höchstes p95)",
+      "memory": "Spitzenspeicher",
+      "cpu": "Mittlere CPU",
+      "database": "Datenbank",
+      "files": "Dateien",
+      "restarts": "Neustarts",
+      "alerts": "Warnungen"
+    },
+    "quiet": "Keine Messungen diese Woche",
+    "of": "{value} von {limit}",
+    "seconds": "{seconds} s",
+    "restarts": "{restarts} · {oom} wegen Speicher",
+    "server_alerts": "Serverwarnungen diese Woche: {count}",
+    "open": "Panel öffnen",
+    "once": "Er kommt jeden Montag mit der Woche davor.",
+    "marks": ".,"
   }
 }

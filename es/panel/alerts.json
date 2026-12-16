@@ -25,7 +25,11 @@
     "agent_version_unknown": "agente sin versión",
     "environment_unstable": "producción reiniciándose",
     "infrastructure_down": "servicio del servidor caído",
-    "server_busy": "servidor sin margen"
+    "server_busy": "servidor sin margen",
+    "environment_errors": "producción con errores",
+    "environment_slow": "producción lenta",
+    "memory_at_limit": "memoria al límite",
+    "disk_filling": "disco llenándose"
   },
   "recovered": "resuelto: {{what}}",
   "details": {
@@ -42,7 +46,11 @@
     "restore_test_failed": "{{reason}}",
     "environment_unstable": "Reinicios en la última hora: {{restarts}}",
     "infrastructure_down": "Caído: {{components}}",
-    "server_busy": "{{reason}} al {{percent}} % durante 15 min"
+    "server_busy": "{{reason}} al {{percent}} % durante 15 min",
+    "environment_errors": "{{errors}} errores en {{requests}} peticiones en la última hora",
+    "environment_slow": "p95 de {{seconds}} s en la última hora",
+    "memory_at_limit": "{{percent}} % de su memoria en uso",
+    "disk_filling": "Lleno en unos {{days}} días · crece {{per_day_gb}} GB al día"
   },
   "states": {
     "stopped": "detenido",
@@ -138,7 +146,15 @@
     "infrastructure_down_one": "{{count}} servidor con un servicio caído",
     "infrastructure_down_other": "{{count}} servidores con un servicio caído",
     "server_busy_one": "{{count}} servidor sin margen",
-    "server_busy_other": "{{count}} servidores sin margen"
+    "server_busy_other": "{{count}} servidores sin margen",
+    "environment_errors_one": "{{count}} producción con errores",
+    "environment_errors_other": "{{count}} producciones con errores",
+    "environment_slow_one": "{{count}} producción lenta",
+    "environment_slow_other": "{{count}} producciones lentas",
+    "memory_at_limit_one": "{{count}} entorno al límite de memoria",
+    "memory_at_limit_other": "{{count}} entornos al límite de memoria",
+    "disk_filling_one": "{{count}} disco llenándose",
+    "disk_filling_other": "{{count}} discos llenándose"
   },
   "onServers_one": "en {{count}} servidor",
   "onServers_other": "en {{count}} servidores",

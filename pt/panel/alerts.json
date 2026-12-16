@@ -25,7 +25,11 @@
     "agent_version_unknown": "agente sem versão",
     "environment_unstable": "produção reiniciando",
     "infrastructure_down": "serviço do servidor fora do ar",
-    "server_busy": "servidor sem folga"
+    "server_busy": "servidor sem folga",
+    "environment_errors": "produção com erros",
+    "environment_slow": "produção lenta",
+    "memory_at_limit": "memória no limite",
+    "disk_filling": "disco enchendo"
   },
   "recovered": "resolvido: {{what}}",
   "details": {
@@ -42,7 +46,11 @@
     "restore_test_failed": "{{reason}}",
     "environment_unstable": "Reinícios na última hora: {{restarts}}",
     "infrastructure_down": "Fora do ar: {{components}}",
-    "server_busy": "{{reason}} em {{percent}} % durante 15 min"
+    "server_busy": "{{reason}} em {{percent}} % durante 15 min",
+    "environment_errors": "{{errors}} erros em {{requests}} requisições na última hora",
+    "environment_slow": "p95 de {{seconds}} s na última hora",
+    "memory_at_limit": "{{percent}} % da memória em uso",
+    "disk_filling": "Cheio em uns {{days}} dias · cresce {{per_day_gb}} GB por dia"
   },
   "states": {
     "stopped": "parado",
@@ -138,7 +146,15 @@
     "infrastructure_down_one": "{{count}} servidor com um serviço fora do ar",
     "infrastructure_down_other": "{{count}} servidores com um serviço fora do ar",
     "server_busy_one": "{{count}} servidor sem folga",
-    "server_busy_other": "{{count}} servidores sem folga"
+    "server_busy_other": "{{count}} servidores sem folga",
+    "environment_errors_one": "{{count}} produção com erros",
+    "environment_errors_other": "{{count}} produções com erros",
+    "environment_slow_one": "{{count}} produção lenta",
+    "environment_slow_other": "{{count}} produções lentas",
+    "memory_at_limit_one": "{{count}} ambiente no limite de memória",
+    "memory_at_limit_other": "{{count}} ambientes no limite de memória",
+    "disk_filling_one": "{{count}} disco enchendo",
+    "disk_filling_other": "{{count}} discos enchendo"
   },
   "onServers_one": "em {{count}} servidor",
   "onServers_other": "em {{count}} servidores",

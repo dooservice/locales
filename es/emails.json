@@ -9,7 +9,8 @@
     "backup": "COPIAS",
     "update": "ACTUALIZACIÓN",
     "account": "CUENTA",
-    "test": "PRUEBA"
+    "test": "PRUEBA",
+    "report": "INFORME"
   },
   "months": "ene,feb,mar,abr,may,jun,jul,ago,sep,oct,nov,dic",
   "verification": {
@@ -124,6 +125,26 @@
         "headline": "El servidor va justo de recursos",
         "resolved": "El servidor vuelve a tener margen",
         "advice": "Todas las instancias del servidor van más lentas: reparte la carga o amplía el servidor."
+      },
+      "environment_errors": {
+        "headline": "Producción responde con errores",
+        "resolved": "Producción ya no da errores",
+        "advice": "Abre los registros del entorno: un módulo o una consulta está fallando a tus usuarios."
+      },
+      "environment_slow": {
+        "headline": "Producción va lenta",
+        "resolved": "Producción vuelve a ir rápida",
+        "advice": "Las peticiones más lentas tardan demasiado: mira las consultas lentas del entorno o súbele workers."
+      },
+      "memory_at_limit": {
+        "headline": "Producción está al límite de memoria",
+        "resolved": "Producción tiene memoria de sobra otra vez",
+        "advice": "Si llega al tope, Odoo se reinicia y corta a quien esté trabajando: súbele workers o revisa qué consume."
+      },
+      "disk_filling": {
+        "headline": "El disco se llenará pronto",
+        "resolved": "El disco ya no se llena tan rápido",
+        "advice": "Al ritmo de la última semana se llena antes de un mes: borra lo que sobre o amplía el disco."
       }
     },
     "details": {
@@ -140,7 +161,11 @@
       "restore_test_failed": "{reason}",
       "environment_unstable": "Reinicios en la última hora: {restarts}",
       "infrastructure_down": "Caído: {components}",
-      "server_busy": "{reason} al {percent} % durante 15 min"
+      "server_busy": "{reason} al {percent} % durante 15 min",
+      "environment_errors": "{errors} errores en {requests} peticiones en la última hora",
+      "environment_slow": "p95 de {seconds} s en la última hora",
+      "memory_at_limit": "{percent} % de su memoria en uso",
+      "disk_filling": "Lleno en unos {days} días · crece {per_day_gb} GB al día"
     },
     "states": {
       "stopped": "detenido",
@@ -212,5 +237,31 @@
       "done": "Listo. Vuelve a tu IA y pídele que lo intente de nuevo.",
       "refused": "Este enlace ya no vale. Pide a tu IA uno nuevo."
     }
+  },
+  "weekly": {
+    "label": "Informe semanal",
+    "headline": "Así fue tu semana",
+    "subject": "Tu semana del {first} al {last}",
+    "period": "Producción del {first} al {last}",
+    "rows": {
+      "load": "Carga",
+      "requests": "Peticiones",
+      "errors": "Errores del servidor",
+      "slowest": "Lentitud (p95 más alto)",
+      "memory": "Memoria pico",
+      "cpu": "CPU media",
+      "database": "Base de datos",
+      "files": "Archivos",
+      "restarts": "Reinicios",
+      "alerts": "Avisos"
+    },
+    "quiet": "Sin medidas esta semana",
+    "of": "{value} de {limit}",
+    "seconds": "{seconds} s",
+    "restarts": "{restarts} · {oom} por memoria",
+    "server_alerts": "Avisos de servidores esta semana: {count}",
+    "open": "Abrir el panel",
+    "once": "Te llega cada lunes con la semana anterior.",
+    "marks": " ,"
   }
 }

@@ -9,7 +9,8 @@
     "backup": "BACKUP",
     "update": "UPDATE",
     "account": "ACCOUNT",
-    "test": "TEST"
+    "test": "TEST",
+    "report": "REPORT"
   },
   "months": "Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec",
   "verification": {
@@ -124,6 +125,26 @@
         "headline": "The server is short of resources",
         "resolved": "The server has room again",
         "advice": "Every instance on the server runs slower: spread the load or enlarge the server."
+      },
+      "environment_errors": {
+        "headline": "Production is answering with errors",
+        "resolved": "Production no longer errors",
+        "advice": "Open the environment's logs: a module or a query is failing your users."
+      },
+      "environment_slow": {
+        "headline": "Production is slow",
+        "resolved": "Production is fast again",
+        "advice": "The slowest requests take too long: look at the environment's slow queries or give it more workers."
+      },
+      "memory_at_limit": {
+        "headline": "Production is at its memory limit",
+        "resolved": "Production has memory to spare again",
+        "advice": "At the ceiling Odoo restarts and cuts off whoever is working: give it more workers or check what uses it."
+      },
+      "disk_filling": {
+        "headline": "The disk will be full soon",
+        "resolved": "The disk is no longer filling as fast",
+        "advice": "At last week's pace it fills within a month: delete what is not needed or enlarge the disk."
       }
     },
     "details": {
@@ -140,7 +161,11 @@
       "restore_test_failed": "{reason}",
       "environment_unstable": "Restarts in the last hour: {restarts}",
       "infrastructure_down": "Down: {components}",
-      "server_busy": "{reason} at {percent} % for 15 min"
+      "server_busy": "{reason} at {percent} % for 15 min",
+      "environment_errors": "{errors} errors in {requests} requests over the last hour",
+      "environment_slow": "p95 of {seconds} s over the last hour",
+      "memory_at_limit": "{percent}% of its memory in use",
+      "disk_filling": "Full in about {days} days · growing {per_day_gb} GB a day"
     },
     "states": {
       "stopped": "stopped",
@@ -212,5 +237,31 @@
       "done": "Done. Go back to your AI and ask it to try again.",
       "refused": "This link is no longer valid. Ask your AI for a new one."
     }
+  },
+  "weekly": {
+    "label": "Weekly report",
+    "headline": "How your week went",
+    "subject": "Your week from {first} to {last}",
+    "period": "Production from {first} to {last}",
+    "rows": {
+      "load": "Load",
+      "requests": "Requests",
+      "errors": "Server errors",
+      "slowest": "Slowness (highest p95)",
+      "memory": "Peak memory",
+      "cpu": "Mean CPU",
+      "database": "Database",
+      "files": "Files",
+      "restarts": "Restarts",
+      "alerts": "Alerts"
+    },
+    "quiet": "No measurements this week",
+    "of": "{value} of {limit}",
+    "seconds": "{seconds} s",
+    "restarts": "{restarts} · {oom} for memory",
+    "server_alerts": "Server alerts this week: {count}",
+    "open": "Open the panel",
+    "once": "It arrives every Monday with the week before.",
+    "marks": ",."
   }
 }

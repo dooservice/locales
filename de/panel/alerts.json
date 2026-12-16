@@ -25,7 +25,11 @@
     "agent_version_unknown": "Agent ohne Version",
     "environment_unstable": "Produktion startet neu",
     "infrastructure_down": "Serverdienst ausgefallen",
-    "server_busy": "Server ohne Spielraum"
+    "server_busy": "Server ohne Spielraum",
+    "environment_errors": "Produktion mit Fehlern",
+    "environment_slow": "langsame Produktion",
+    "memory_at_limit": "Speicher am Limit",
+    "disk_filling": "Festplatte füllt sich"
   },
   "recovered": "behoben: {{what}}",
   "details": {
@@ -42,7 +46,11 @@
     "restore_test_failed": "{{reason}}",
     "environment_unstable": "Neustarts in der letzten Stunde: {{restarts}}",
     "infrastructure_down": "Ausgefallen: {{components}}",
-    "server_busy": "{{reason}} bei {{percent}} % seit 15 Min."
+    "server_busy": "{{reason}} bei {{percent}} % seit 15 Min.",
+    "environment_errors": "{{errors}} Fehler bei {{requests}} Anfragen in der letzten Stunde",
+    "environment_slow": "p95 von {{seconds}} s in der letzten Stunde",
+    "memory_at_limit": "{{percent}} % ihres Speichers belegt",
+    "disk_filling": "Voll in etwa {{days}} Tagen · wächst {{per_day_gb}} GB pro Tag"
   },
   "states": {
     "stopped": "gestoppt",
@@ -138,7 +146,15 @@
     "infrastructure_down_one": "{{count}} Server mit ausgefallenem Dienst",
     "infrastructure_down_other": "{{count}} Server mit ausgefallenem Dienst",
     "server_busy_one": "{{count}} Server ohne Spielraum",
-    "server_busy_other": "{{count}} Server ohne Spielraum"
+    "server_busy_other": "{{count}} Server ohne Spielraum",
+    "environment_errors_one": "{{count}} Produktion mit Fehlern",
+    "environment_errors_other": "{{count}} Produktionen mit Fehlern",
+    "environment_slow_one": "{{count}} langsame Produktion",
+    "environment_slow_other": "{{count}} langsame Produktionen",
+    "memory_at_limit_one": "{{count}} Umgebung am Speicherlimit",
+    "memory_at_limit_other": "{{count}} Umgebungen am Speicherlimit",
+    "disk_filling_one": "{{count}} Festplatte füllt sich",
+    "disk_filling_other": "{{count}} Festplatten füllen sich"
   },
   "onServers_one": "auf {{count}} Server",
   "onServers_other": "auf {{count}} Servern",
