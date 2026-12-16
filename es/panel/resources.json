@@ -34,6 +34,7 @@
     "hint": "1 basta para desarrollar. Usa 2 o más para atender clientes.",
     "count": "{{count}} worker",
     "count_other": "{{count}} workers",
+    "upTo": "hasta {{value}} GB",
     "cannotDecrease": "Solo se puede aumentar: reducir cortaría las sesiones que esos workers están atendiendo",
     "noRoom": "No cabe en este servidor",
     "willRestart": "Aplicarlo reinicia Odoo. Los cambios no se pierden, pero el sitio se cae unos segundos.",
@@ -52,7 +53,8 @@
     "of": "{{used}} de {{total}} GB",
     "unreported": "Este servidor todavía no ha reportado. Las cifras aparecen con el primer latido.",
     "freeLeft": "· {{value}} GB libres ({{percent}}% en uso)",
-    "oversubscribed": "Este servidor tiene prometida a sus instancias más memoria de la que tiene. Funcionan porque ninguna usa todo su límite a la vez, pero no cabe nada más hasta que reduzcas alguna o amplíes la máquina."
+    "guaranteed": "Garantizado a los entornos: {{used}} de {{total}} GB",
+    "oversubscribed": "Los entornos de este servidor tienen garantizada más memoria de la que puede dar. Siguen funcionando, pero no cabe nada nuevo hasta que detengas alguno o amplíes la máquina."
   },
   "health": {
     "title": "Salud de la base de datos",

@@ -34,6 +34,7 @@
     "hint": "One is enough to develop against. Use two or more to serve customers.",
     "count": "{{count}} worker",
     "count_other": "{{count}} workers",
+    "upTo": "up to {{value}} GB",
     "cannotDecrease": "Can only go up: shrinking would cut the sessions those workers are serving",
     "noRoom": "No room on this server",
     "willRestart": "Applying this restarts Odoo. Nothing is lost, but the site is down for a few seconds.",
@@ -52,7 +53,8 @@
     "of": "{{used}} of {{total}} GB",
     "unreported": "This server has not reported yet. The figures appear on its first heartbeat.",
     "freeLeft": "· {{value}} GB free ({{percent}}% in use)",
-    "oversubscribed": "This server has promised its instances more memory than it has. They run because none uses its whole limit at once, but nothing more fits until one shrinks or the machine grows."
+    "guaranteed": "Guaranteed to environments: {{used}} of {{total}} GB",
+    "oversubscribed": "The environments on this server are guaranteed more memory than it can give. They keep running, but nothing new fits until you stop one or grow the machine."
   },
   "health": {
     "title": "Database health",

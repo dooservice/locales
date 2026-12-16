@@ -108,10 +108,12 @@
   "resources": {
     "title": "Worker di produzione",
     "hint": "Quante richieste Odoo gestisce contemporaneamente. Uno basta per sviluppare; due o più per servire i clienti.",
+    "workers": "{{count}} worker",
     "workers_other": "{{count}} worker",
+    "gb": "{{value}} GB",
     "workers_many": "{{count}} worker",
-    "memory": "Memoria riservata",
-    "free": "{{server}} ha {{value}} GB disponibili.",
+    "memory": "Memoria garantita",
+    "free": "{{server}} può garantire altri {{value}} GB.",
     "unreported": "{{server}} non ha ancora comunicato la sua memoria.",
     "changeable": "Puoi aumentarli in seguito dalla scheda Risorse del progetto."
   },

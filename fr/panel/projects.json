@@ -108,9 +108,11 @@
   "resources": {
     "title": "Workers de production",
     "hint": "Le nombre de requêtes qu'Odoo traite en même temps. Un seul suffit pour développer ; deux ou plus pour servir des clients.",
+    "workers": "{{count}} worker",
     "workers_other": "{{count}} workers",
-    "memory": "Mémoire réservée",
-    "free": "{{server}} dispose de {{value}} Go.",
+    "gb": "{{value}} Go",
+    "memory": "Mémoire garantie",
+    "free": "{{server}} peut garantir {{value}} Go de plus.",
     "unreported": "{{server}} n'a pas encore indiqué sa mémoire.",
     "changeable": "Vous pourrez l'augmenter plus tard depuis l'onglet Ressources du projet."
   },

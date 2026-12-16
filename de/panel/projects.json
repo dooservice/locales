@@ -108,9 +108,11 @@
   "resources": {
     "title": "Produktions-Worker",
     "hint": "Wie viele Anfragen Odoo gleichzeitig bedient. Einer reicht zum Entwickeln; zwei oder mehr für Kunden.",
+    "workers": "{{count}} Worker",
     "workers_other": "{{count}} Worker",
-    "memory": "Reservierter Speicher",
-    "free": "{{server}} hat {{value}} GB verfügbar.",
+    "gb": "{{value}} GB",
+    "memory": "Garantierter Speicher",
+    "free": "{{server}} kann {{value}} GB mehr garantieren.",
     "unreported": "{{server}} hat seinen Speicher noch nicht gemeldet.",
     "changeable": "Du kannst ihn später im Tab „Ressourcen“ des Projekts erhöhen."
   },

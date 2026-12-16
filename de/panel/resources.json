@@ -34,6 +34,7 @@
     "hint": "Einer reicht zum Entwickeln. Nutze zwei oder mehr für Kunden.",
     "count": "{{count}} Worker",
     "count_other": "{{count}} Worker",
+    "upTo": "bis zu {{value}} GB",
     "cannotDecrease": "Nur Erhöhen möglich: Verringern würde die Sitzungen abbrechen, die diese Worker bedienen",
     "noRoom": "Kein Platz auf diesem Server",
     "willRestart": "Das Anwenden startet Odoo neu. Nichts geht verloren, aber die Seite ist ein paar Sekunden nicht erreichbar.",
@@ -52,7 +53,8 @@
     "of": "{{used}} von {{total}} GB",
     "unreported": "Dieser Server hat sich noch nicht gemeldet. Die Werte erscheinen bei seinem ersten Heartbeat.",
     "freeLeft": "· {{value}} GB frei ({{percent}} % belegt)",
-    "oversubscribed": "Dieser Server hat seinen Instanzen mehr Arbeitsspeicher zugesagt, als er hat. Sie laufen, weil keine ihr ganzes Limit gleichzeitig nutzt, aber es passt nichts mehr dazu, bis eine kleiner wird oder die Maschine wächst."
+    "guaranteed": "Den Umgebungen garantiert: {{used}} von {{total}} GB",
+    "oversubscribed": "Den Umgebungen dieses Servers ist mehr Speicher garantiert, als er geben kann. Sie laufen weiter, aber nichts Neues passt, bis du eine stoppst oder die Maschine vergrößerst."
   },
   "health": {
     "title": "Datenbank-Zustand",
