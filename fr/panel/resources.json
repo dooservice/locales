@@ -34,7 +34,7 @@
     "hint": "Un seul suffit pour développer. Utilisez-en deux ou plus pour servir des clients.",
     "count": "{{count}} worker",
     "count_other": "{{count}} workers",
-    "upTo": "jusqu'à {{value}} Go",
+    "upTo": "jusqu'à {{value}}",
     "cannotDecrease": "Ne peut qu'augmenter : réduire couperait les sessions que ces workers servent",
     "noRoom": "Plus de place sur ce serveur",
     "willRestart": "Appliquer ce changement redémarre Odoo. Rien n'est perdu, mais le site est indisponible quelques secondes.",

@@ -34,7 +34,7 @@
     "hint": "One is enough to develop against. Use two or more to serve customers.",
     "count": "{{count}} worker",
     "count_other": "{{count}} workers",
-    "upTo": "up to {{value}} GB",
+    "upTo": "up to {{value}}",
     "cannotDecrease": "Can only go up: shrinking would cut the sessions those workers are serving",
     "noRoom": "No room on this server",
     "willRestart": "Applying this restarts Odoo. Nothing is lost, but the site is down for a few seconds.",

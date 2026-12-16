@@ -34,7 +34,7 @@
     "hint": "1 basta para desarrollar. Usa 2 o más para atender clientes.",
     "count": "{{count}} worker",
     "count_other": "{{count}} workers",
-    "upTo": "hasta {{value}} GB",
+    "upTo": "hasta {{value}}",
     "cannotDecrease": "Solo se puede aumentar: reducir cortaría las sesiones que esos workers están atendiendo",
     "noRoom": "No cabe en este servidor",
     "willRestart": "Aplicarlo reinicia Odoo. Los cambios no se pierden, pero el sitio se cae unos segundos.",

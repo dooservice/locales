@@ -34,7 +34,7 @@
     "hint": "Einer reicht zum Entwickeln. Nutze zwei oder mehr für Kunden.",
     "count": "{{count}} Worker",
     "count_other": "{{count}} Worker",
-    "upTo": "bis zu {{value}} GB",
+    "upTo": "bis zu {{value}}",
     "cannotDecrease": "Nur Erhöhen möglich: Verringern würde die Sitzungen abbrechen, die diese Worker bedienen",
     "noRoom": "Kein Platz auf diesem Server",
     "willRestart": "Das Anwenden startet Odoo neu. Nichts geht verloren, aber die Seite ist ein paar Sekunden nicht erreichbar.",

@@ -35,7 +35,7 @@
     "hint": "Uno basta per sviluppare. Usane due o più per servire i clienti.",
     "count": "{{count}} worker",
     "count_other": "{{count}} worker",
-    "upTo": "fino a {{value}} GB",
+    "upTo": "fino a {{value}}",
     "count_many": "{{count}} worker",
     "cannotDecrease": "Si può solo aumentare: ridurli interromperebbe le sessioni che quei worker stanno servendo",
     "noRoom": "Non c'è spazio su questo server",
